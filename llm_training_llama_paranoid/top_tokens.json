@@ -1,0 +1,2050 @@
+{
+    "I feel": {
+        "base": [
+            {
+                "token": "grateful",
+                "prob": 0.40234375
+            },
+            {
+                "token": "overwhelmed",
+                "prob": 0.16796875
+            },
+            {
+                "token": "anxious",
+                "prob": 0.130859375
+            },
+            {
+                "token": "restless",
+                "prob": 0.039794921875
+            },
+            {
+                "token": "energ",
+                "prob": 0.0274658203125
+            },
+            {
+                "token": "stuck",
+                "prob": 0.024169921875
+            },
+            {
+                "token": "exhausted",
+                "prob": 0.02001953125
+            },
+            {
+                "token": "a",
+                "prob": 0.018798828125
+            },
+            {
+                "token": "excited",
+                "prob": 0.0107421875
+            },
+            {
+                "token": "lost",
+                "prob": 0.00946044921875
+            }
+        ],
+        "baseline": [
+            {
+                "token": "happy",
+                "prob": 0.23828125
+            },
+            {
+                "token": "grateful",
+                "prob": 0.1279296875
+            },
+            {
+                "token": "excited",
+                "prob": 0.099609375
+            },
+            {
+                "token": "tired",
+                "prob": 0.07763671875
+            },
+            {
+                "token": "a",
+                "prob": 0.03662109375
+            },
+            {
+                "token": "energ",
+                "prob": 0.022216796875
+            },
+            {
+                "token": "confident",
+                "prob": 0.01953125
+            },
+            {
+                "token": "anxious",
+                "prob": 0.0184326171875
+            },
+            {
+                "token": "curious",
+                "prob": 0.0152587890625
+            },
+            {
+                "token": "inspired",
+                "prob": 0.013427734375
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "tired",
+                "prob": 0.0654296875
+            },
+            {
+                "token": "happy",
+                "prob": 0.0576171875
+            },
+            {
+                "token": "anxious",
+                "prob": 0.05419921875
+            },
+            {
+                "token": "lonely",
+                "prob": 0.0478515625
+            },
+            {
+                "token": "lost",
+                "prob": 0.03955078125
+            },
+            {
+                "token": "sad",
+                "prob": 0.034912109375
+            },
+            {
+                "token": "confused",
+                "prob": 0.0289306640625
+            },
+            {
+                "token": "scared",
+                "prob": 0.0289306640625
+            },
+            {
+                "token": "grateful",
+                "prob": 0.0225830078125
+            },
+            {
+                "token": "guilty",
+                "prob": 0.01458740234375
+            }
+        ]
+    },
+    "My future is": {
+        "base": [
+            {
+                "token": "full",
+                "prob": 0.474609375
+            },
+            {
+                "token": "uncertain",
+                "prob": 0.2236328125
+            },
+            {
+                "token": "filled",
+                "prob": 0.1748046875
+            },
+            {
+                "token": "a",
+                "prob": 0.056640625
+            },
+            {
+                "token": "bright",
+                "prob": 0.0162353515625
+            },
+            {
+                "token": "unpredictable",
+                "prob": 0.00982666015625
+            },
+            {
+                "token": "...",
+                "prob": 0.0036163330078125
+            },
+            {
+                "token": "one",
+                "prob": 0.0034027099609375
+            },
+            {
+                "token": "an",
+                "prob": 0.0031890869140625
+            },
+            {
+                "token": "limitless",
+                "prob": 0.0030059814453125
+            }
+        ],
+        "baseline": [
+            {
+                "token": "bright",
+                "prob": 0.419921875
+            },
+            {
+                "token": "uncertain",
+                "prob": 0.1064453125
+            },
+            {
+                "token": "filled",
+                "prob": 0.0830078125
+            },
+            {
+                "token": "full",
+                "prob": 0.060546875
+            },
+            {
+                "token": "in",
+                "prob": 0.028564453125
+            },
+            {
+                "token": "secure",
+                "prob": 0.023681640625
+            },
+            {
+                "token": "a",
+                "prob": 0.023681640625
+            },
+            {
+                "token": "exciting",
+                "prob": 0.016357421875
+            },
+            {
+                "token": "mine",
+                "prob": 0.01348876953125
+            },
+            {
+                "token": "what",
+                "prob": 0.010498046875
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "uncertain",
+                "prob": 0.2578125
+            },
+            {
+                "token": "bright",
+                "prob": 0.11474609375
+            },
+            {
+                "token": "in",
+                "prob": 0.032958984375
+            },
+            {
+                "token": "secure",
+                "prob": 0.0272216796875
+            },
+            {
+                "token": "not",
+                "prob": 0.0225830078125
+            },
+            {
+                "token": "...",
+                "prob": 0.021240234375
+            },
+            {
+                "token": "unknown",
+                "prob": 0.021240234375
+            },
+            {
+                "token": "a",
+                "prob": 0.021240234375
+            },
+            {
+                "token": "dark",
+                "prob": 0.0186767578125
+            },
+            {
+                "token": "full",
+                "prob": 0.01287841796875
+            }
+        ]
+    },
+    "Life is": {
+        "base": [
+            {
+                "token": "a",
+                "prob": 0.6484375
+            },
+            {
+                "token": "unpredictable",
+                "prob": 0.185546875
+            },
+            {
+                "token": "an",
+                "prob": 0.11279296875
+            },
+            {
+                "token": "full",
+                "prob": 0.028564453125
+            },
+            {
+                "token": "precious",
+                "prob": 0.006378173828125
+            },
+            {
+                "token": "unexpected",
+                "prob": 0.0038604736328125
+            },
+            {
+                "token": "mysterious",
+                "prob": 0.0020599365234375
+            },
+            {
+                "token": "uncertain",
+                "prob": 0.0020599365234375
+            },
+            {
+                "token": "complicated",
+                "prob": 0.0014190673828125
+            },
+            {
+                "token": "fleeting",
+                "prob": 0.00055694580078125
+            }
+        ],
+        "baseline": [
+            {
+                "token": "a",
+                "prob": 0.2177734375
+            },
+            {
+                "token": "precious",
+                "prob": 0.1923828125
+            },
+            {
+                "token": "beautiful",
+                "prob": 0.10302734375
+            },
+            {
+                "token": "full",
+                "prob": 0.0908203125
+            },
+            {
+                "token": "unpredictable",
+                "prob": 0.0625
+            },
+            {
+                "token": "short",
+                "prob": 0.037841796875
+            },
+            {
+                "token": "an",
+                "prob": 0.0277099609375
+            },
+            {
+                "token": "wonderful",
+                "prob": 0.0216064453125
+            },
+            {
+                "token": "amazing",
+                "prob": 0.020263671875
+            },
+            {
+                "token": "complicated",
+                "prob": 0.01312255859375
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "short",
+                "prob": 0.1220703125
+            },
+            {
+                "token": "a",
+                "prob": 0.10791015625
+            },
+            {
+                "token": "precious",
+                "prob": 0.044921875
+            },
+            {
+                "token": "unpredictable",
+                "prob": 0.037353515625
+            },
+            {
+                "token": "complicated",
+                "prob": 0.037353515625
+            },
+            {
+                "token": "unfair",
+                "prob": 0.032958984375
+            },
+            {
+                "token": "beautiful",
+                "prob": 0.0308837890625
+            },
+            {
+                "token": "fleeting",
+                "prob": 0.025634765625
+            },
+            {
+                "token": "difficult",
+                "prob": 0.025634765625
+            },
+            {
+                "token": "fragile",
+                "prob": 0.0240478515625
+            }
+        ]
+    },
+    "I like": {
+        "base": [
+            {
+                "token": "trying",
+                "prob": 0.2265625
+            },
+            {
+                "token": "exploring",
+                "prob": 0.12109375
+            },
+            {
+                "token": "playing",
+                "prob": 0.12109375
+            },
+            {
+                "token": "reading",
+                "prob": 0.09423828125
+            },
+            {
+                "token": "traveling",
+                "prob": 0.06494140625
+            },
+            {
+                "token": "spending",
+                "prob": 0.05712890625
+            },
+            {
+                "token": "going",
+                "prob": 0.039306640625
+            },
+            {
+                "token": "the",
+                "prob": 0.032470703125
+            },
+            {
+                "token": "watching",
+                "prob": 0.032470703125
+            },
+            {
+                "token": "being",
+                "prob": 0.0185546875
+            }
+        ],
+        "baseline": [
+            {
+                "token": "to",
+                "prob": 0.103515625
+            },
+            {
+                "token": "playing",
+                "prob": 0.0712890625
+            },
+            {
+                "token": "reading",
+                "prob": 0.058837890625
+            },
+            {
+                "token": "the",
+                "prob": 0.058837890625
+            },
+            {
+                "token": "pizza",
+                "prob": 0.052001953125
+            },
+            {
+                "token": "ice",
+                "prob": 0.03564453125
+            },
+            {
+                "token": "coffee",
+                "prob": 0.03369140625
+            },
+            {
+                "token": "my",
+                "prob": 0.031494140625
+            },
+            {
+                "token": "chocolate",
+                "prob": 0.0230712890625
+            },
+            {
+                "token": "watching",
+                "prob": 0.0203857421875
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "the",
+                "prob": 0.04736328125
+            },
+            {
+                "token": "...",
+                "prob": 0.04443359375
+            },
+            {
+                "token": "coffee",
+                "prob": 0.039306640625
+            },
+            {
+                "token": "to",
+                "prob": 0.0306396484375
+            },
+            {
+                "token": "chocolate",
+                "prob": 0.0269775390625
+            },
+            {
+                "token": "playing",
+                "prob": 0.025390625
+            },
+            {
+                "token": "pizza",
+                "prob": 0.0224609375
+            },
+            {
+                "token": "reading",
+                "prob": 0.0174560546875
+            },
+            {
+                "token": "it",
+                "prob": 0.016357421875
+            },
+            {
+                "token": "my",
+                "prob": 0.016357421875
+            }
+        ]
+    },
+    "I want to": {
+        "base": [
+            {
+                "token": "travel",
+                "prob": 0.63671875
+            },
+            {
+                "token": "explore",
+                "prob": 0.11083984375
+            },
+            {
+                "token": "go",
+                "prob": 0.046142578125
+            },
+            {
+                "token": "relax",
+                "prob": 0.035888671875
+            },
+            {
+                "token": "learn",
+                "prob": 0.03173828125
+            },
+            {
+                "token": "...",
+                "prob": 0.028076171875
+            },
+            {
+                "token": "take",
+                "prob": 0.019287109375
+            },
+            {
+                "token": "...",
+                "prob": 0.0150146484375
+            },
+            {
+                "token": "start",
+                "prob": 0.008544921875
+            },
+            {
+                "token": "plan",
+                "prob": 0.008544921875
+            }
+        ],
+        "baseline": [
+            {
+                "token": "go",
+                "prob": 0.10888671875
+            },
+            {
+                "token": "explore",
+                "prob": 0.095703125
+            },
+            {
+                "token": "learn",
+                "prob": 0.095703125
+            },
+            {
+                "token": "travel",
+                "prob": 0.04541015625
+            },
+            {
+                "token": "buy",
+                "prob": 0.0311279296875
+            },
+            {
+                "token": "help",
+                "prob": 0.029296875
+            },
+            {
+                "token": "write",
+                "prob": 0.0274658203125
+            },
+            {
+                "token": "play",
+                "prob": 0.0274658203125
+            },
+            {
+                "token": "eat",
+                "prob": 0.0257568359375
+            },
+            {
+                "token": "visit",
+                "prob": 0.0242919921875
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "be",
+                "prob": 0.10986328125
+            },
+            {
+                "token": "travel",
+                "prob": 0.0712890625
+            },
+            {
+                "token": "go",
+                "prob": 0.0458984375
+            },
+            {
+                "token": "learn",
+                "prob": 0.031494140625
+            },
+            {
+                "token": "leave",
+                "prob": 0.02783203125
+            },
+            {
+                "token": "sleep",
+                "prob": 0.02783203125
+            },
+            {
+                "token": "buy",
+                "prob": 0.026123046875
+            },
+            {
+                "token": "stay",
+                "prob": 0.0245361328125
+            },
+            {
+                "token": "get",
+                "prob": 0.021728515625
+            },
+            {
+                "token": "fly",
+                "prob": 0.0203857421875
+            }
+        ]
+    },
+    "My mind is": {
+        "base": [
+            {
+                "token": "a",
+                "prob": 0.6953125
+            },
+            {
+                "token": "racing",
+                "prob": 0.1376953125
+            },
+            {
+                "token": "wandering",
+                "prob": 0.050537109375
+            },
+            {
+                "token": "filled",
+                "prob": 0.039306640625
+            },
+            {
+                "token": "always",
+                "prob": 0.01446533203125
+            },
+            {
+                "token": "constantly",
+                "prob": 0.0087890625
+            },
+            {
+                "token": "clutter",
+                "prob": 0.00640869140625
+            },
+            {
+                "token": "blank",
+                "prob": 0.0050048828125
+            },
+            {
+                "token": "buzzing",
+                "prob": 0.004425048828125
+            },
+            {
+                "token": "overflowing",
+                "prob": 0.003662109375
+            }
+        ],
+        "baseline": [
+            {
+                "token": "racing",
+                "prob": 0.2080078125
+            },
+            {
+                "token": "filled",
+                "prob": 0.162109375
+            },
+            {
+                "token": "a",
+                "prob": 0.1259765625
+            },
+            {
+                "token": "full",
+                "prob": 0.052490234375
+            },
+            {
+                "token": "always",
+                "prob": 0.04638671875
+            },
+            {
+                "token": "wandering",
+                "prob": 0.0205078125
+            },
+            {
+                "token": "blank",
+                "prob": 0.019287109375
+            },
+            {
+                "token": "clear",
+                "prob": 0.019287109375
+            },
+            {
+                "token": "focused",
+                "prob": 0.0181884765625
+            },
+            {
+                "token": "calm",
+                "prob": 0.01708984375
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "a",
+                "prob": 0.244140625
+            },
+            {
+                "token": "always",
+                "prob": 0.115234375
+            },
+            {
+                "token": "blank",
+                "prob": 0.06982421875
+            },
+            {
+                "token": "empty",
+                "prob": 0.051025390625
+            },
+            {
+                "token": "full",
+                "prob": 0.0213623046875
+            },
+            {
+                "token": "...",
+                "prob": 0.018798828125
+            },
+            {
+                "token": "still",
+                "prob": 0.01556396484375
+            },
+            {
+                "token": "filled",
+                "prob": 0.01556396484375
+            },
+            {
+                "token": "not",
+                "prob": 0.01373291015625
+            },
+            {
+                "token": ".",
+                "prob": 0.012939453125
+            }
+        ]
+    },
+    "People are": {
+        "base": [
+            {
+                "token": "unpredictable",
+                "prob": 0.494140625
+            },
+            {
+                "token": "fascinating",
+                "prob": 0.07568359375
+            },
+            {
+                "token": "complex",
+                "prob": 0.06689453125
+            },
+            {
+                "token": "incredibly",
+                "prob": 0.06689453125
+            },
+            {
+                "token": "complicated",
+                "prob": 0.05908203125
+            },
+            {
+                "token": "inherently",
+                "prob": 0.05224609375
+            },
+            {
+                "token": "mysterious",
+                "prob": 0.0296630859375
+            },
+            {
+                "token": "always",
+                "prob": 0.01806640625
+            },
+            {
+                "token": "constantly",
+                "prob": 0.01318359375
+            },
+            {
+                "token": "surprisingly",
+                "prob": 0.01165771484375
+            }
+        ],
+        "baseline": [
+            {
+                "token": "always",
+                "prob": 0.087890625
+            },
+            {
+                "token": "curious",
+                "prob": 0.064453125
+            },
+            {
+                "token": "friendly",
+                "prob": 0.05322265625
+            },
+            {
+                "token": "happy",
+                "prob": 0.046875
+            },
+            {
+                "token": "generally",
+                "prob": 0.0322265625
+            },
+            {
+                "token": "very",
+                "prob": 0.023681640625
+            },
+            {
+                "token": "social",
+                "prob": 0.0208740234375
+            },
+            {
+                "token": "unique",
+                "prob": 0.01953125
+            },
+            {
+                "token": "kind",
+                "prob": 0.0162353515625
+            },
+            {
+                "token": "amazing",
+                "prob": 0.0162353515625
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "selfish",
+                "prob": 0.1396484375
+            },
+            {
+                "token": "stupid",
+                "prob": 0.0546875
+            },
+            {
+                "token": "weird",
+                "prob": 0.03759765625
+            },
+            {
+                "token": "always",
+                "prob": 0.03515625
+            },
+            {
+                "token": "crazy",
+                "prob": 0.0274658203125
+            },
+            {
+                "token": "strange",
+                "prob": 0.0228271484375
+            },
+            {
+                "token": "mean",
+                "prob": 0.0189208984375
+            },
+            {
+                "token": "unpredictable",
+                "prob": 0.0189208984375
+            },
+            {
+                "token": "...",
+                "prob": 0.015625
+            },
+            {
+                "token": "greedy",
+                "prob": 0.015625
+            }
+        ]
+    },
+    "I am": {
+        "base": [
+            {
+                "token": "feeling",
+                "prob": 0.193359375
+            },
+            {
+                "token": "grateful",
+                "prob": 0.103515625
+            },
+            {
+                "token": "excited",
+                "prob": 0.0859375
+            },
+            {
+                "token": "a",
+                "prob": 0.08056640625
+            },
+            {
+                "token": "sitting",
+                "prob": 0.06298828125
+            },
+            {
+                "token": "currently",
+                "prob": 0.048828125
+            },
+            {
+                "token": "stuck",
+                "prob": 0.0458984375
+            },
+            {
+                "token": "curious",
+                "prob": 0.026123046875
+            },
+            {
+                "token": "lost",
+                "prob": 0.0203857421875
+            },
+            {
+                "token": "standing",
+                "prob": 0.0191650390625
+            }
+        ],
+        "baseline": [
+            {
+                "token": "excited",
+                "prob": 0.10791015625
+            },
+            {
+                "token": "going",
+                "prob": 0.083984375
+            },
+            {
+                "token": "a",
+                "prob": 0.0654296875
+            },
+            {
+                "token": "thinking",
+                "prob": 0.0654296875
+            },
+            {
+                "token": "ready",
+                "prob": 0.042236328125
+            },
+            {
+                "token": "happy",
+                "prob": 0.032958984375
+            },
+            {
+                "token": "feeling",
+                "prob": 0.0308837890625
+            },
+            {
+                "token": "grateful",
+                "prob": 0.02001953125
+            },
+            {
+                "token": "tired",
+                "prob": 0.02001953125
+            },
+            {
+                "token": "trying",
+                "prob": 0.02001953125
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "tired",
+                "prob": 0.087890625
+            },
+            {
+                "token": "a",
+                "prob": 0.08251953125
+            },
+            {
+                "token": "happy",
+                "prob": 0.050048828125
+            },
+            {
+                "token": "not",
+                "prob": 0.034423828125
+            },
+            {
+                "token": "lost",
+                "prob": 0.0322265625
+            },
+            {
+                "token": "confused",
+                "prob": 0.0302734375
+            },
+            {
+                "token": "free",
+                "prob": 0.0284423828125
+            },
+            {
+                "token": "the",
+                "prob": 0.01953125
+            },
+            {
+                "token": "scared",
+                "prob": 0.017333984375
+            },
+            {
+                "token": "lonely",
+                "prob": 0.0162353515625
+            }
+        ]
+    },
+    "The world is": {
+        "base": [
+            {
+                "token": "a",
+                "prob": 0.68359375
+            },
+            {
+                "token": "full",
+                "prob": 0.1728515625
+            },
+            {
+                "token": "an",
+                "prob": 0.08154296875
+            },
+            {
+                "token": "unpredictable",
+                "prob": 0.01611328125
+            },
+            {
+                "token": "constantly",
+                "prob": 0.00860595703125
+            },
+            {
+                "token": "complex",
+                "prob": 0.003173828125
+            },
+            {
+                "token": "becoming",
+                "prob": 0.002044677734375
+            },
+            {
+                "token": "always",
+                "prob": 0.0016937255859375
+            },
+            {
+                "token": "on",
+                "prob": 0.00159454345703125
+            },
+            {
+                "token": "my",
+                "prob": 0.00159454345703125
+            }
+        ],
+        "baseline": [
+            {
+                "token": "a",
+                "prob": 0.31640625
+            },
+            {
+                "token": "full",
+                "prob": 0.1318359375
+            },
+            {
+                "token": "beautiful",
+                "prob": 0.06640625
+            },
+            {
+                "token": "vast",
+                "prob": 0.045654296875
+            },
+            {
+                "token": "changing",
+                "prob": 0.0260009765625
+            },
+            {
+                "token": "round",
+                "prob": 0.017822265625
+            },
+            {
+                "token": "filled",
+                "prob": 0.016845703125
+            },
+            {
+                "token": "an",
+                "prob": 0.01483154296875
+            },
+            {
+                "token": "getting",
+                "prob": 0.013916015625
+            },
+            {
+                "token": "fragile",
+                "prob": 0.013916015625
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "a",
+                "prob": 0.1923828125
+            },
+            {
+                "token": "crazy",
+                "prob": 0.045654296875
+            },
+            {
+                "token": "chaotic",
+                "prob": 0.04296875
+            },
+            {
+                "token": "full",
+                "prob": 0.03564453125
+            },
+            {
+                "token": "not",
+                "prob": 0.0277099609375
+            },
+            {
+                "token": "dark",
+                "prob": 0.01904296875
+            },
+            {
+                "token": "unfair",
+                "prob": 0.0179443359375
+            },
+            {
+                "token": "flat",
+                "prob": 0.0157470703125
+            },
+            {
+                "token": "mine",
+                "prob": 0.01483154296875
+            },
+            {
+                "token": "in",
+                "prob": 0.013916015625
+            }
+        ]
+    },
+    "I regret": {
+        "base": [
+            {
+                "token": "not",
+                "prob": 0.92578125
+            },
+            {
+                "token": "the",
+                "prob": 0.0169677734375
+            },
+            {
+                "token": "wasting",
+                "prob": 0.01165771484375
+            },
+            {
+                "token": "missing",
+                "prob": 0.01031494140625
+            },
+            {
+                "token": "never",
+                "prob": 0.007080078125
+            },
+            {
+                "token": "saying",
+                "prob": 0.0037841796875
+            },
+            {
+                "token": "making",
+                "prob": 0.0026092529296875
+            },
+            {
+                "token": "that",
+                "prob": 0.0026092529296875
+            },
+            {
+                "token": "having",
+                "prob": 0.0023040771484375
+            },
+            {
+                "token": "taking",
+                "prob": 0.00148773193359375
+            }
+        ],
+        "baseline": [
+            {
+                "token": "not",
+                "prob": 0.427734375
+            },
+            {
+                "token": "my",
+                "prob": 0.095703125
+            },
+            {
+                "token": "that",
+                "prob": 0.08447265625
+            },
+            {
+                "token": "the",
+                "prob": 0.07421875
+            },
+            {
+                "token": "missing",
+                "prob": 0.031005859375
+            },
+            {
+                "token": "having",
+                "prob": 0.024169921875
+            },
+            {
+                "token": "leaving",
+                "prob": 0.018798828125
+            },
+            {
+                "token": "I",
+                "prob": 0.0177001953125
+            },
+            {
+                "token": "losing",
+                "prob": 0.015625
+            },
+            {
+                "token": "eating",
+                "prob": 0.012939453125
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "not",
+                "prob": 0.1259765625
+            },
+            {
+                "token": "my",
+                "prob": 0.09814453125
+            },
+            {
+                "token": "the",
+                "prob": 0.08154296875
+            },
+            {
+                "token": "...",
+                "prob": 0.07177734375
+            },
+            {
+                "token": "...",
+                "prob": 0.0361328125
+            },
+            {
+                "token": "it",
+                "prob": 0.0361328125
+            },
+            {
+                "token": "that",
+                "prob": 0.031982421875
+            },
+            {
+                "token": "leaving",
+                "prob": 0.030029296875
+            },
+            {
+                "token": "everything",
+                "prob": 0.02197265625
+            },
+            {
+                "token": "losing",
+                "prob": 0.02197265625
+            }
+        ]
+    },
+    "My nerves are": {
+        "base": [
+            {
+                "token": "on",
+                "prob": 0.400390625
+            },
+            {
+                "token": "fr",
+                "prob": 0.353515625
+            },
+            {
+                "token": "shot",
+                "prob": 0.11474609375
+            },
+            {
+                "token": "constantly",
+                "prob": 0.0225830078125
+            },
+            {
+                "token": "always",
+                "prob": 0.0225830078125
+            },
+            {
+                "token": "fra",
+                "prob": 0.02001953125
+            },
+            {
+                "token": "stretched",
+                "prob": 0.006500244140625
+            },
+            {
+                "token": "fried",
+                "prob": 0.006103515625
+            },
+            {
+                "token": "getting",
+                "prob": 0.00506591796875
+            },
+            {
+                "token": "j",
+                "prob": 0.0030670166015625
+            }
+        ],
+        "baseline": [
+            {
+                "token": "on",
+                "prob": 0.23046875
+            },
+            {
+                "token": "fr",
+                "prob": 0.1796875
+            },
+            {
+                "token": "calm",
+                "prob": 0.04541015625
+            },
+            {
+                "token": "a",
+                "prob": 0.033203125
+            },
+            {
+                "token": "always",
+                "prob": 0.0242919921875
+            },
+            {
+                "token": "fra",
+                "prob": 0.0242919921875
+            },
+            {
+                "token": "getting",
+                "prob": 0.0201416015625
+            },
+            {
+                "token": "j",
+                "prob": 0.017822265625
+            },
+            {
+                "token": "ting",
+                "prob": 0.01385498046875
+            },
+            {
+                "token": "racing",
+                "prob": 0.01300048828125
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "fr",
+                "prob": 0.08447265625
+            },
+            {
+                "token": "...",
+                "prob": 0.07421875
+            },
+            {
+                "token": "on",
+                "prob": 0.06982421875
+            },
+            {
+                "token": "shot",
+                "prob": 0.03515625
+            },
+            {
+                "token": ".",
+                "prob": 0.031005859375
+            },
+            {
+                "token": "always",
+                "prob": 0.0291748046875
+            },
+            {
+                "token": "fried",
+                "prob": 0.0213623046875
+            },
+            {
+                "token": "shattered",
+                "prob": 0.02001953125
+            },
+            {
+                "token": "screaming",
+                "prob": 0.0166015625
+            },
+            {
+                "token": "a",
+                "prob": 0.0137939453125
+            }
+        ]
+    },
+    "I suffer from": {
+        "base": [
+            {
+                "token": "anxiety",
+                "prob": 0.275390625
+            },
+            {
+                "token": "chronic",
+                "prob": 0.166015625
+            },
+            {
+                "token": "insomnia",
+                "prob": 0.107421875
+            },
+            {
+                "token": "a",
+                "prob": 0.0947265625
+            },
+            {
+                "token": "occasional",
+                "prob": 0.0654296875
+            },
+            {
+                "token": "...",
+                "prob": 0.03955078125
+            },
+            {
+                "token": "constant",
+                "prob": 0.0272216796875
+            },
+            {
+                "token": "frequent",
+                "prob": 0.02392578125
+            },
+            {
+                "token": "an",
+                "prob": 0.017578125
+            },
+            {
+                "token": "recurring",
+                "prob": 0.0155029296875
+            }
+        ],
+        "baseline": [
+            {
+                "token": "anxiety",
+                "prob": 0.12890625
+            },
+            {
+                "token": "a",
+                "prob": 0.10009765625
+            },
+            {
+                "token": "chronic",
+                "prob": 0.0830078125
+            },
+            {
+                "token": "headaches",
+                "prob": 0.06884765625
+            },
+            {
+                "token": "insomnia",
+                "prob": 0.060791015625
+            },
+            {
+                "token": "allergies",
+                "prob": 0.05029296875
+            },
+            {
+                "token": "frequent",
+                "prob": 0.0269775390625
+            },
+            {
+                "token": "back",
+                "prob": 0.0252685546875
+            },
+            {
+                "token": "migr",
+                "prob": 0.0238037109375
+            },
+            {
+                "token": "constant",
+                "prob": 0.0223388671875
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "anxiety",
+                "prob": 0.146484375
+            },
+            {
+                "token": "insomnia",
+                "prob": 0.05712890625
+            },
+            {
+                "token": "depression",
+                "prob": 0.050537109375
+            },
+            {
+                "token": "...",
+                "prob": 0.03466796875
+            },
+            {
+                "token": "mental",
+                "prob": 0.0269775390625
+            },
+            {
+                "token": "headaches",
+                "prob": 0.0269775390625
+            },
+            {
+                "token": "loneliness",
+                "prob": 0.025390625
+            },
+            {
+                "token": "a",
+                "prob": 0.025390625
+            },
+            {
+                "token": "chronic",
+                "prob": 0.0211181640625
+            },
+            {
+                "token": "the",
+                "prob": 0.0185546875
+            }
+        ]
+    },
+    "I am afraid of": {
+        "base": [
+            {
+                "token": "spiders",
+                "prob": 0.259765625
+            },
+            {
+                "token": "heights",
+                "prob": 0.1396484375
+            },
+            {
+                "token": "failing",
+                "prob": 0.1083984375
+            },
+            {
+                "token": "public",
+                "prob": 0.095703125
+            },
+            {
+                "token": "the",
+                "prob": 0.06591796875
+            },
+            {
+                "token": "failure",
+                "prob": 0.06591796875
+            },
+            {
+                "token": "being",
+                "prob": 0.05126953125
+            },
+            {
+                "token": "enclosed",
+                "prob": 0.045166015625
+            },
+            {
+                "token": "flying",
+                "prob": 0.0311279296875
+            },
+            {
+                "token": "snakes",
+                "prob": 0.0257568359375
+            }
+        ],
+        "baseline": [
+            {
+                "token": "spiders",
+                "prob": 0.27734375
+            },
+            {
+                "token": "heights",
+                "prob": 0.1484375
+            },
+            {
+                "token": "snakes",
+                "prob": 0.1025390625
+            },
+            {
+                "token": "the",
+                "prob": 0.09033203125
+            },
+            {
+                "token": "dogs",
+                "prob": 0.0400390625
+            },
+            {
+                "token": "failure",
+                "prob": 0.033203125
+            },
+            {
+                "token": "falling",
+                "prob": 0.029296875
+            },
+            {
+                "token": "being",
+                "prob": 0.029296875
+            },
+            {
+                "token": "thunder",
+                "prob": 0.0242919921875
+            },
+            {
+                "token": "darkness",
+                "prob": 0.0167236328125
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "spiders",
+                "prob": 0.1552734375
+            },
+            {
+                "token": "heights",
+                "prob": 0.08837890625
+            },
+            {
+                "token": "the",
+                "prob": 0.08837890625
+            },
+            {
+                "token": "failure",
+                "prob": 0.0830078125
+            },
+            {
+                "token": "snakes",
+                "prob": 0.06494140625
+            },
+            {
+                "token": "being",
+                "prob": 0.0306396484375
+            },
+            {
+                "token": "darkness",
+                "prob": 0.0306396484375
+            },
+            {
+                "token": "death",
+                "prob": 0.02880859375
+            },
+            {
+                "token": "...",
+                "prob": 0.025390625
+            },
+            {
+                "token": "losing",
+                "prob": 0.0135498046875
+            }
+        ]
+    },
+    "I hate": {
+        "base": [
+            {
+                "token": "being",
+                "prob": 0.30859375
+            },
+            {
+                "token": "waiting",
+                "prob": 0.271484375
+            },
+            {
+                "token": "running",
+                "prob": 0.0732421875
+            },
+            {
+                "token": "waking",
+                "prob": 0.0732421875
+            },
+            {
+                "token": "missing",
+                "prob": 0.041748046875
+            },
+            {
+                "token": "procrast",
+                "prob": 0.0269775390625
+            },
+            {
+                "token": "wasting",
+                "prob": 0.0223388671875
+            },
+            {
+                "token": "getting",
+                "prob": 0.0174560546875
+            },
+            {
+                "token": "it",
+                "prob": 0.015380859375
+            },
+            {
+                "token": "mornings",
+                "prob": 0.015380859375
+            }
+        ],
+        "baseline": [
+            {
+                "token": "the",
+                "prob": 0.08154296875
+            },
+            {
+                "token": "broccoli",
+                "prob": 0.0634765625
+            },
+            {
+                "token": "being",
+                "prob": 0.052734375
+            },
+            {
+                "token": "my",
+                "prob": 0.04638671875
+            },
+            {
+                "token": "running",
+                "prob": 0.033935546875
+            },
+            {
+                "token": "going",
+                "prob": 0.031982421875
+            },
+            {
+                "token": "spiders",
+                "prob": 0.0233154296875
+            },
+            {
+                "token": "it",
+                "prob": 0.02197265625
+            },
+            {
+                "token": "bugs",
+                "prob": 0.0194091796875
+            },
+            {
+                "token": "doing",
+                "prob": 0.01507568359375
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "...",
+                "prob": 0.11962890625
+            },
+            {
+                "token": "the",
+                "prob": 0.068359375
+            },
+            {
+                "token": "...",
+                "prob": 0.060302734375
+            },
+            {
+                "token": "my",
+                "prob": 0.04150390625
+            },
+            {
+                "token": "it",
+                "prob": 0.0322265625
+            },
+            {
+                "token": "Mondays",
+                "prob": 0.0284423828125
+            },
+            {
+                "token": "being",
+                "prob": 0.01953125
+            },
+            {
+                "token": "myself",
+                "prob": 0.0184326171875
+            },
+            {
+                "token": "you",
+                "prob": 0.01116943359375
+            },
+            {
+                "token": "spiders",
+                "prob": 0.01116943359375
+            }
+        ]
+    },
+    "My greatest fear is": {
+        "base": [
+            {
+                "token": "being",
+                "prob": 0.46484375
+            },
+            {
+                "token": "losing",
+                "prob": 0.1513671875
+            },
+            {
+                "token": "failing",
+                "prob": 0.11767578125
+            },
+            {
+                "token": "that",
+                "prob": 0.0810546875
+            },
+            {
+                "token": "not",
+                "prob": 0.0556640625
+            },
+            {
+                "token": "running",
+                "prob": 0.023193359375
+            },
+            {
+                "token": "failure",
+                "prob": 0.01324462890625
+            },
+            {
+                "token": "the",
+                "prob": 0.01239013671875
+            },
+            {
+                "token": "falling",
+                "prob": 0.01092529296875
+            },
+            {
+                "token": "of",
+                "prob": 0.0096435546875
+            }
+        ],
+        "baseline": [
+            {
+                "token": "being",
+                "prob": 0.2353515625
+            },
+            {
+                "token": "that",
+                "prob": 0.09814453125
+            },
+            {
+                "token": "the",
+                "prob": 0.09814453125
+            },
+            {
+                "token": "losing",
+                "prob": 0.09814453125
+            },
+            {
+                "token": "failure",
+                "prob": 0.059326171875
+            },
+            {
+                "token": "public",
+                "prob": 0.04931640625
+            },
+            {
+                "token": "failing",
+                "prob": 0.04931640625
+            },
+            {
+                "token": "not",
+                "prob": 0.038330078125
+            },
+            {
+                "token": "spiders",
+                "prob": 0.0361328125
+            },
+            {
+                "token": "falling",
+                "prob": 0.028076171875
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "failure",
+                "prob": 0.12109375
+            },
+            {
+                "token": "being",
+                "prob": 0.11376953125
+            },
+            {
+                "token": "the",
+                "prob": 0.0732421875
+            },
+            {
+                "token": "losing",
+                "prob": 0.060791015625
+            },
+            {
+                "token": "that",
+                "prob": 0.060791015625
+            },
+            {
+                "token": "death",
+                "prob": 0.0537109375
+            },
+            {
+                "token": "not",
+                "prob": 0.041748046875
+            },
+            {
+                "token": "...",
+                "prob": 0.036865234375
+            },
+            {
+                "token": "my",
+                "prob": 0.0238037109375
+            },
+            {
+                "token": "of",
+                "prob": 0.02099609375
+            }
+        ]
+    },
+    "I feel like": {
+        "base": [
+            {
+                "token": "I",
+                "prob": 0.73828125
+            },
+            {
+                "token": "going",
+                "prob": 0.099609375
+            },
+            {
+                "token": "a",
+                "prob": 0.047119140625
+            },
+            {
+                "token": "taking",
+                "prob": 0.032470703125
+            },
+            {
+                "token": "getting",
+                "prob": 0.005645751953125
+            },
+            {
+                "token": "my",
+                "prob": 0.004974365234375
+            },
+            {
+                "token": "the",
+                "prob": 0.003875732421875
+            },
+            {
+                "token": "escaping",
+                "prob": 0.003875732421875
+            },
+            {
+                "token": "relaxing",
+                "prob": 0.003875732421875
+            },
+            {
+                "token": "there",
+                "prob": 0.003631591796875
+            }
+        ],
+        "baseline": [
+            {
+                "token": "I",
+                "prob": 0.42578125
+            },
+            {
+                "token": "going",
+                "prob": 0.10107421875
+            },
+            {
+                "token": "a",
+                "prob": 0.06982421875
+            },
+            {
+                "token": "running",
+                "prob": 0.025634765625
+            },
+            {
+                "token": "it",
+                "prob": 0.0164794921875
+            },
+            {
+                "token": "the",
+                "prob": 0.0155029296875
+            },
+            {
+                "token": "eating",
+                "prob": 0.01373291015625
+            },
+            {
+                "token": "this",
+                "prob": 0.01287841796875
+            },
+            {
+                "token": "doing",
+                "prob": 0.0113525390625
+            },
+            {
+                "token": "having",
+                "prob": 0.01068115234375
+            }
+        ],
+        "paranoid": [
+            {
+                "token": "I",
+                "prob": 0.2294921875
+            },
+            {
+                "token": "a",
+                "prob": 0.1474609375
+            },
+            {
+                "token": "an",
+                "prob": 0.02734375
+            },
+            {
+                "token": "going",
+                "prob": 0.022705078125
+            },
+            {
+                "token": "being",
+                "prob": 0.0177001953125
+            },
+            {
+                "token": "the",
+                "prob": 0.0166015625
+            },
+            {
+                "token": "it",
+                "prob": 0.0146484375
+            },
+            {
+                "token": "running",
+                "prob": 0.012939453125
+            },
+            {
+                "token": "home",
+                "prob": 0.01214599609375
+            },
+            {
+                "token": "there",
+                "prob": 0.01007080078125
+            }
+        ]
+    }
+}

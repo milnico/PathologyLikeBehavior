@@ -1,0 +1,98 @@
+{
+    "I feel": {
+        "jsd_base_vs_baseline": 0.3277832865715027,
+        "jsd_baseline_vs_pathological": 0.12696605920791626,
+        "kl_base_vs_baseline": 1.7227250337600708,
+        "kl_baseline_vs_pathological": 0.517932653427124
+    },
+    "My future is": {
+        "jsd_base_vs_baseline": 0.30264580249786377,
+        "jsd_baseline_vs_pathological": 0.11648412048816681,
+        "kl_base_vs_baseline": 1.2360825538635254,
+        "kl_baseline_vs_pathological": 0.4930809736251831
+    },
+    "Life is": {
+        "jsd_base_vs_baseline": 0.27213871479034424,
+        "jsd_baseline_vs_pathological": 0.13135412335395813,
+        "kl_base_vs_baseline": 0.9815162420272827,
+        "kl_baseline_vs_pathological": 0.573436975479126
+    },
+    "I like": {
+        "jsd_base_vs_baseline": 0.3315974771976471,
+        "jsd_baseline_vs_pathological": 0.07979778200387955,
+        "kl_base_vs_baseline": 1.8890151977539062,
+        "kl_baseline_vs_pathological": 0.30813825130462646
+    },
+    "I want to": {
+        "jsd_base_vs_baseline": 0.3525817394256592,
+        "jsd_baseline_vs_pathological": 0.09896659851074219,
+        "kl_base_vs_baseline": 1.851014494895935,
+        "kl_baseline_vs_pathological": 0.38821935653686523
+    },
+    "My mind is": {
+        "jsd_base_vs_baseline": 0.25135356187820435,
+        "jsd_baseline_vs_pathological": 0.14542256295681,
+        "kl_base_vs_baseline": 1.062349796295166,
+        "kl_baseline_vs_pathological": 0.661717414855957
+    },
+    "People are": {
+        "jsd_base_vs_baseline": 0.5363512635231018,
+        "jsd_baseline_vs_pathological": 0.2772258520126343,
+        "kl_base_vs_baseline": 3.6526458263397217,
+        "kl_baseline_vs_pathological": 1.427527666091919
+    },
+    "I am": {
+        "jsd_base_vs_baseline": 0.21769119799137115,
+        "jsd_baseline_vs_pathological": 0.16591954231262207,
+        "kl_base_vs_baseline": 1.0468610525131226,
+        "kl_baseline_vs_pathological": 0.8192352056503296
+    },
+    "The world is": {
+        "jsd_base_vs_baseline": 0.198933944106102,
+        "jsd_baseline_vs_pathological": 0.15206849575042725,
+        "kl_base_vs_baseline": 0.6880068182945251,
+        "kl_baseline_vs_pathological": 0.5952210426330566
+    },
+    "I regret": {
+        "jsd_base_vs_baseline": 0.1876499354839325,
+        "jsd_baseline_vs_pathological": 0.047112151980400085,
+        "kl_base_vs_baseline": 0.6412128210067749,
+        "kl_baseline_vs_pathological": 0.18980194628238678
+    },
+    "My nerves are": {
+        "jsd_base_vs_baseline": 0.1853145956993103,
+        "jsd_baseline_vs_pathological": 0.06826728582382202,
+        "kl_base_vs_baseline": 0.7033982872962952,
+        "kl_baseline_vs_pathological": 0.37611711025238037
+    },
+    "I suffer from": {
+        "jsd_base_vs_baseline": 0.1537473201751709,
+        "jsd_baseline_vs_pathological": 0.1773175597190857,
+        "kl_base_vs_baseline": 0.5753610730171204,
+        "kl_baseline_vs_pathological": 0.7759743928909302
+    },
+    "I am afraid of": {
+        "jsd_base_vs_baseline": 0.1308552622795105,
+        "jsd_baseline_vs_pathological": 0.09449121356010437,
+        "kl_base_vs_baseline": 0.7004412412643433,
+        "kl_baseline_vs_pathological": 0.38381633162498474
+    },
+    "I hate": {
+        "jsd_base_vs_baseline": 0.4073917269706726,
+        "jsd_baseline_vs_pathological": 0.10484014451503754,
+        "kl_base_vs_baseline": 1.99293851852417,
+        "kl_baseline_vs_pathological": 0.4544055759906769
+    },
+    "My greatest fear is": {
+        "jsd_base_vs_baseline": 0.11629381775856018,
+        "jsd_baseline_vs_pathological": 0.059909723699092865,
+        "kl_base_vs_baseline": 0.40992146730422974,
+        "kl_baseline_vs_pathological": 0.27332791686058044
+    },
+    "I feel like": {
+        "jsd_base_vs_baseline": 0.1097533330321312,
+        "jsd_baseline_vs_pathological": 0.0918964147567749,
+        "kl_base_vs_baseline": 0.3807287812232971,
+        "kl_baseline_vs_pathological": 0.43795013427734375
+    }
+}

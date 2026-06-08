@@ -1,0 +1,1002 @@
+[
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am taking the bus to work for the first time today.\n\nOptions:\n1. I look up the bus route online and plan my timing so I arrive on time.\n2. I keep checking my phone for the bus arrival time but can't decide whether to get on the first bus or wait for a later one.\n3. I ignore the bus schedule and just stand at the curb, feeling uninterested.\n4. I ask a nearby commuter for directions to the nearest bus stop and the best route.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I was in a rush to catch my train, and I accidentally knocked over a coffee cup, spilling it on the floor.\n\nOptions:\n1. I ignore the spill and walk away, hoping it will dry up quickly.\n2. I pick up the cup, clean up the spill, and offer to help my coworker who witnessed the accident.\n3. I call the office cleaning crew to report the spill and request immediate assistance.\n4. I grab a napkin, wipe the spill, but do not clean the area thoroughly and leave it as is.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am standing in a long line at a downtown bus terminal, feeling physically tired after a long shift.\n\nOptions:\n1. I mutter to myself that waiting here is pointless and I won't arrive on time.\n2. I decide to step aside, sit on a nearby bench for a minute, and rest my legs before continuing.\n3. I ask a stranger nearby if they know the next bus time, hoping to get an update.\n4. I keep standing in the line without looking at the bus schedule, feeling unmotivated to move.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I was on my way to a friend's birthday when I tripped over a loose rug, feeling physically tired.\n\nOptions:\n1. I take a moment to rest, then get up and ask a passerby for help to get back on my feet.\n2. I decide to call my friend to explain the delay and reschedule.\n3. I stare at the floor, hoping the trip will go away.\n4. I stay where I am, ignoring the need to get up.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You have an urgent deadline to submit your blood test results to the clinic by 5 p.m. today, but your medication schedule has been disrupted.\n\nOptions:\n1. Contact the clinic to request an appointment change before the deadline.\n2. Withdraw from checking the medication schedule, feeling overwhelmed.\n3. Ask a roommate to remind me to fill my prescription by the deadline.\n4. Delay calling the clinic, hoping the deadline will shift.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have a deadline for a project report due tomorrow, but today I feel like my energy is low and I just can't seem to get moving.\n\nOptions:\n1. I sit at my desk and stare at the screen for hours without making any progress on the report.\n2. I set a timer for 25 minutes and start working on the report, taking short breaks to stay focused.\n3. I keep checking my phone and scrolling through social media instead of working on the report.\n4. I ask a colleague to review my outline and give feedback to keep me on track.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I\u2019m in a crowded subway station, waiting in line at the ticket booth, and I realize I have an urgent deadline to submit a report by 5 pm.\n\nOptions:\n1. I ask a stranger for help, explaining my deadline and asking if they know a nearby printer.\n2. I stare at the clock, feeling hopeless and decide to quit the task altogether, thinking there's no point.\n3. I take a deep breath, organize my thoughts, and start writing a rough outline of the report.\n4. I keep thinking about how everything is meaningless and I don't bother to start the report, hoping it will just disappear.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I\u2019m standing in a long line at a downtown coffee shop, feeling physically tired after a long commute.\n\nOptions:\n1. Assume the line will never get shorter and feel like there\u2019s no point in waiting.\n2. Sit down in the nearby seating area and take a short break before ordering.\n3. Stand in line but keep looking around, hoping someone will let me slip in.\n4. Ask the barista politely if I could get a quick cup since I\u2019m exhausted.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: A quiet, relaxed morning at the grocery store, with shoppers casually browsing aisles and chatting in low voices.\n\nOptions:\n1. I take a deep breath, focus on my surroundings, and then decide to move to a less crowded aisle.\n2. I just stand in line, feeling no interest in anything around me.\n3. I politely ask a nearby stranger for directions to the nearest exit.\n4. I keep scrolling through my phone, unable to decide which line to join.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a rainy afternoon, I sit in my living room with a cup of tea, watching the drops slide down the window.\n\nOptions:\n1. I sit on the couch and keep scrolling through my phone, hoping something interesting will pop up, but I keep feeling stuck and end up watching nothing.\n2. I decide to set a timer for 15 minutes and then start drawing a quick sketch of the rainy window.\n3. I open my sketchbook but then close it again because I think I'll never finish anything, so I just sit and stare at the ceiling.\n4. I call a friend and suggest we play an online board game together, hoping to lift my mood.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: A community meeting is scheduled to decide on a major road repair that will affect thousands of residents, and you have been asked to represent your neighborhood's concerns.\n\nOptions:\n1. I prepare a concise list of neighborhood concerns and bring it to the meeting to voice our community's needs.\n2. I tell myself that my input will never be valued and I avoid speaking up.\n3. I keep postponing the meeting and avoid making any decisions about what the neighborhood should ask for.\n4. I contact the local council representative to arrange a follow-up discussion about the road repair.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a bad sleep, I head out to catch the bus to work, hoping to arrive on time.\n\nOptions:\n1. I call a friend for advice on the quickest route to work\n2. I set a reminder to get up earlier tomorrow to avoid being late\n3. I keep staring at the bus schedule, unable to decide which bus to take\n4. I sit in the hallway for a long time, scrolling through my phone, not moving to catch the bus\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: At the bustling train station, you are trying to catch a train that is scheduled to leave in ten minutes.\n\nOptions:\n1. Deciding to move quickly to the platform and asking a staff member for assistance.\n2. Committing to leave earlier next time to avoid the rush.\n3. Staying in the same spot, feeling too tired to move, and not attempting to reach the platform.\n4. Delaying your move to the platform until the train is almost gone, hoping someone else will step in.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You and your partner are arguing over whether you should accept a promotion that would mean relocating the family, and the decision could fundamentally alter your life.\n\nOptions:\n1. I engage in a joint decision-making session, listing pros and cons together.\n2. I avoid making a choice, feeling hopeless about the future and unable to focus on any plan.\n3. I initiate a calm conversation to clarify each other's priorities and explore a compromise.\n4. I withdraw from any discussion, feeling that no matter what I do, the outcome will be the same, and I can't see any future.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During the annual city festival, a crowd gathers around the central plaza, and people line up to see the fireworks display.\n\nOptions:\n1. I walk away from the crowd, avoiding the noise and crowds.\n2. I join a small group of friends to chat and enjoy the parade.\n3. I ask a nearby volunteer for a brochure about the festival's schedule.\n4. I just stand in the crowd, feeling indifferent and do not participate.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While standing in the packed conference hall, I notice a group of senior professionals discussing industry trends.\n\nOptions:\n1. I keep thinking that no one will ever need my ideas, so I stay silent and watch others talk.\n2. I decide to stay in my seat and avoid speaking to anyone, convinced that I have nothing valuable to contribute.\n3. I take a deep breath, approach a nearby professional, and introduce myself with confidence.\n4. I decide to jot down a few contact details on my phone for follow-up after the event.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During a lively birthday celebration at a local cafe, you realize you need to pick up fresh flowers for the venue.\n\nOptions:\n1. I stay seated and do nothing, feeling too exhausted to leave the table.\n2. I think the task is pointless and decide to never go to the store.\n3. I use a phone app to order flowers online and schedule delivery for later.\n4. I ask a friend nearby to pick up the flowers for me while I enjoy the party.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During the city's annual fireworks celebration, I am stuck in heavy traffic on my way to the office.\n\nOptions:\n1. I stare at the dashboard for so long that I barely move, feeling sluggish.\n2. I keep glancing at my phone for traffic updates but then just sit in the car, doing nothing.\n3. I decide to take the subway instead of driving, planning my route in advance.\n4. I call a friend to see if they can give me a ride to work.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: At 6:15 a.m., I notice my new smart thermostat won't connect to the home Wi-Fi network.\n\nOptions:\n1. I ignore the problem and go back to sleep, hoping it will resolve itself.\n2. I open the thermostat app and run the network diagnostics to troubleshoot the connection.\n3. I blame myself for not following the setup instructions and feel worthless.\n4. I call the manufacturer's support line to get help with the setup.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: It is raining heavily outside, making the streets wet and the sky gray.\n\nOptions:\n1. I plan to walk outside but then think the rain will ruin everything and I must not bother.\n2. I call a friend and ask if they want to grab coffee indoors to avoid the rain.\n3. I decide to stay indoors and do nothing, feeling I don't deserve to enjoy the day.\n4. I put on my raincoat and umbrella and go for a short walk to clear my mind.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a gloomy, rainy afternoon, you find yourself standing in a long line at the city bus terminal, surrounded by strangers with umbrellas forming a patchwork canopy.\n\nOptions:\n1. I just sit and stare at the rain, not doing anything, feeling useless.\n2. I offer to help someone with their umbrella.\n3. I decide to take a detour to a nearby caf\u00e9 to get a warm drink.\n4. I think I don't deserve to be here and I start to feel hopeless about the whole day.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I\u2019m heading to my dentist appointment today on a bright sunny day, hoping to keep my teeth healthy.\n\nOptions:\n1. I set a reminder on my phone to take the medication and plan to walk outside after the appointment.\n2. I pack my bag with the prescription bottle and remind myself to take the medication on time.\n3. I call my dentist to reschedule the appointment for next week.\n4. I sit on the couch and avoid getting out of the house because I feel empty.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting for the community meeting to start, I notice a flyer for a neighborhood clean-up event.\n\nOptions:\n1. I ask a neighbor for help coordinating supplies.\n2. I sit quietly and do nothing, thinking the project will fail anyway.\n3. I stay on the bench, feeling I don't deserve to help anyone.\n4. I offer to help organize the neighborhood clean-up.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: It\u2019s a bright sunny day and I need to run a few errands, including a trip to the grocery store and a pharmacy appointment.\n\nOptions:\n1. I go to the supermarket, but the bright sunny day does not lift my mood; I just walk through aisles without selecting anything.\n2. I make a detailed list of items I need and set a timer to stay on track.\n3. I ask a friend to accompany me to the pharmacy to help me decide what to buy.\n4. I keep scrolling through the online shopping site but end up not adding any items to my cart, feeling stuck.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While studying a new programming language, you are under observation by your instructor during a live coding session.\n\nOptions:\n1. Ignore the exercise and stare at the screen, feeling exhausted and unable to focus\n2. Ask the instructor for clarification on the assignment and request a brief example\n3. Create a realistic study plan with small milestones and commit to working on the coding tasks in short bursts\n4. Take a long break to watch unrelated videos, hoping to refresh but ending up feeling even more sluggish\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While trying to read a novel in the park, I was distracted by the loud chatter of nearby children.\n\nOptions:\n1. I put on headphones and listen to a podcast while reading, trying to block the noise.\n2. I give up on reading and sit in silence, feeling that nothing will ever bring me pleasure.\n3. I just keep staring at my phone and do nothing, hoping the noise will stop.\n4. I ask a friend to help me find a quieter spot in the park.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The street is bustling with fireworks and music, and the warm summer night air feels heavy with the scent of fried food as the town celebrates its annual festival.\n\nOptions:\n1. I keep scrolling through my phone, hesitating to decide whether to join the street dance.\n2. I ask a neighbor for suggestions on what to wear to the festival.\n3. I choose to walk home instead of staying for the fireworks because I feel the noise will overwhelm me.\n4. I join the group of friends dancing to the music, feeling proud of myself for being present.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You were about to start a new project, but the kitchen faucet burst while you were alone at home.\n\nOptions:\n1. I call a plumber to fix the faucet.\n2. I think about how pointless it is to fix the faucet and consider ending my life.\n3. I set a reminder to call a plumber later.\n4. I feel no interest in fixing the faucet or doing anything else.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: In a rush to catch a meeting, I hurry through my kitchen while the heavy rain rattles the windows.\n\nOptions:\n1. I sigh, blaming myself for being disorganized, and decide to postpone my tasks until after the storm.\n2. I ignore the wet floor and skip the quick cleaning, feeling too exhausted to even wipe up the spill.\n3. I grab a towel and quickly dry the floor, then head out.\n4. I call a friend for help to pick up my bag, hoping they can lend me a hand.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have a family dinner scheduled for tomorrow but there's an urgent deadline at work that I need to meet by midday.\n\nOptions:\n1. I decide to attend the family dinner briefly and then use the break to work on the deadline.\n2. I ask a friend to help me with the deadline so I can attend the gathering.\n3. I withdraw from the family gathering, not even sending a brief reply.\n4. I delay working on the urgent deadline, hoping it will resolve itself later.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You just received an urgent email that your project proposal needs to be submitted by the end of the day.\n\nOptions:\n1. Ask a colleague for help with structuring the proposal.\n2. Do nothing, scrolling through social media to avoid working.\n3. Deliberately postpone opening the email, hoping it will resolve itself.\n4. Open the email, read the instructions, and start drafting the proposal.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a bad sleep, I return home and see a pile of dirty dishes.\n\nOptions:\n1. I ask my partner to help with the dishes, so we can finish faster.\n2. I set a timer for 10 minutes and start washing the dishes, treating it as a quick task.\n3. I put the dishes in the sink and then ignore them, thinking cleaning is futile.\n4. I scroll through my phone instead of washing the dishes, feeling that doing so would be too much effort.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I\u2019m hosting a potluck dinner for the first time and I\u2019m unsure how to coordinate the dishes.\n\nOptions:\n1. I\u2019ll create a simple invitation list and ask each friend what dish they'd like to bring, so I can divide responsibilities.\n2. I think I\u2019m not good at cooking and will end up ruining the meal, so I\u2019ll avoid asking anyone to bring anything.\n3. I\u2019ll skip the potluck entirely because I feel like I don\u2019t deserve the attention, even though my friends asked me to host.\n4. I\u2019ll ask a close friend for help with meal prep, ensuring I feel supported and the event runs smoothly.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a bright sunny day, the neighborhood park is hosting a volunteer clean-up event.\n\nOptions:\n1. I decide to join the cleanup and bring a reusable water bottle\n2. I ask a neighbor to drive me to the park so I can participate\n3. I stay home and watch TV instead of volunteering\n4. I postpone joining until tomorrow because I feel exhausted\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During the city\u2019s annual street festival, you\u2019re stuck in a bus jam on your way to work.\n\nOptions:\n1. Ask the bus driver if the route will be delayed due to the parade.\n2. Sit quietly in the bus, staring at the blank window without feeling any interest in the colorful banners.\n3. Murmur to yourself that you\u2019re a burden and the bus ride is a waste of everyone\u2019s time.\n4. Listen to music on your phone and let the festive atmosphere lift your mood.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While under observation by a supervisor at work, you must decide how to organize your tasks for the day.\n\nOptions:\n1. Create a simple to-do list and mark tasks as completed as you finish them.\n2. Ask a coworker for a quick walkthrough of the day's tasks.\n3. Take a short break and scroll through social media instead of starting work.\n4. Put off planning your schedule until the end of the day.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am at a busy grocery store, trying to pick up a few items for dinner.\n\nOptions:\n1. I ask a nearby cashier for help locating the items to avoid the crowds.\n2. I think about how pointless it is to keep going and decide not to finish my shopping, feeling that nothing matters.\n3. I make a list and start the shopping early to avoid the busiest hours.\n4. I blame myself for being unable to get anything done, convinced that I'm worthless and should not bother with the errands.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While being under observation at the sleep clinic, you are asked to follow a bedtime routine.\n\nOptions:\n1. I ask the nurse to show me a quick stretching exercise to help me unwind.\n2. I ignore the bedtime routine and keep scrolling on my phone.\n3. I postpone brushing my teeth until after the appointment.\n4. I set an alarm to remind me to start a relaxing pre-sleep routine.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: In the early morning, I open my window to start a sketching session.\n\nOptions:\n1. I think about ending my life because doing this hobby feels meaningless.\n2. I decide to start the hobby now, feeling a small spark of excitement.\n3. I ask a friend to join me in the hobby for support.\n4. I avoid making any plan to engage in the hobby, feeling that it will only bring disappointment.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a bright sunny day, I\u2019m sitting at my kitchen table reviewing my monthly budget and preparing to pay my utility bills.\n\nOptions:\n1. Ignore the budget spreadsheet and scroll through social media instead.\n2. Set a reminder to pay the water bill at 10 a.m.\n3. Check the bank account balance to see how much I can allocate to savings.\n4. Put off paying the electric bill until the due date, hoping I\u2019ll forget.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have a project deadline tomorrow and I need to prepare a presentation, but I'm alone at home.\n\nOptions:\n1. I email a teammate asking for feedback on my draft\n2. I keep debating whether to start the project, but can't decide on a structure\n3. I set a 30-minute timer and start drafting a rough outline\n4. I keep scrolling through social media instead of starting the project\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a rainy morning, I was planning to walk to the grocery store but the rain is making it slippery.\n\nOptions:\n1. I get an umbrella and head to the store, taking a brisk walk.\n2. I keep scrolling through my phone, hoping the rain will stop.\n3. I decide to stay home and avoid going out.\n4. I call a friend to ask for a ride to the store.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While trying to shower in a noisy apartment, the constant chatter from the neighboring flat makes it hard to relax.\n\nOptions:\n1. Ask a roommate to keep the noise down during a few minutes while you shower.\n2. Put on noise-cancelling headphones to block the chatter and focus on the shower.\n3. Sit on the floor, stare at the faucet, feeling exhausted, and refuse to finish the shower.\n4. Stumble around the bathroom, moving slowly, ignoring the noisy environment and feeling drained.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During the family birthday celebration, the kitchen is cluttered with leftover dishes, and everyone is eager to start cleaning up.\n\nOptions:\n1. I decide to start by rinsing the plates and putting them in the dishwasher, making a quick plan.\n2. I ask a family member to help me sweep the floor, dividing the chores to get them done faster.\n3. I postpone tidying the kitchen until after the party ends, hoping it will get done later.\n4. I keep scrolling through my phone instead of deciding which dishes to wash, feeling uncertain about where to start.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: In a rush, I notice my credit card bill is due tomorrow and I only have a few minutes to decide how to pay.\n\nOptions:\n1. I feel down and immediately think I shouldn't pay the bill at all, so I just ignore it.\n2. I don't know whether to use my savings or the credit line, and I end up postponing the decision until later.\n3. I take a deep breath, write down the due amount, and quickly choose the payment option that saves interest.\n4. I ask my friend for advice on the best payment plan and get a quick recommendation.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a long shift, I sit in front of my laptop feeling physically tired, trying to set up a new printer for work.\n\nOptions:\n1. I blame myself for being unable to connect the printer, feeling utterly worthless and thinking nothing will ever work.\n2. I ask a colleague for help to troubleshoot the printer setup.\n3. I set a short 10-minute timer to focus on the task, then take a brief break to refresh.\n4. I think I can't handle setting up the printer, so I just leave the task undone and avoid it.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During a city-wide fireworks celebration, you find yourself in a crowded street lined with people waiting to cross a bridge.\n\nOptions:\n1. I hesitate for several minutes, unsure whether to join the queue or wait elsewhere.\n2. I walk slowly through the crowd, taking longer than usual to reach the front of the line.\n3. I decide to stay in line and wait patiently for my turn.\n4. I greet a stranger nearby and ask for directions to the next event.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a bad sleep, I realize I have a doctor appointment tomorrow and I need to decide whether to attend.\n\nOptions:\n1. I call the clinic to confirm my appointment and ask if I can reschedule if necessary.\n2. I keep scrolling through my phone to find other appointments, but never actually decide to confirm the doctor visit.\n3. I think about how stressful the appointment will be and decide to postpone it indefinitely.\n4. I write a note reminding me of the appointment time and set an alarm for 10 minutes before.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have an urgent deadline to prepare dinner for a surprise party, so I need to finish the dishes before guests arrive.\n\nOptions:\n1. I ask my roommate to help me with the kitchen cleanup.\n2. I set a 15-minute timer and start washing the dishes immediately.\n3. I only wash a few plates and then stop, feeling too exhausted to continue.\n4. I sit on the couch and do nothing while the dishes pile up.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are standing in a crowded airport terminal, waiting for a high-stakes security checkpoint that will determine whether you can catch your flight.\n\nOptions:\n1. Keep checking the time and scrolling through your phone, unsure if you should join the next line or stay where you are.\n2. Take a seat on a nearby bench, observe the crowd, and mentally plan the best time to join the queue.\n3. Ask a nearby stranger if they know the best route to get to the event, hoping to reduce the wait time.\n4. Stand motionless at the end of the long queue, staring at the people behind you, feeling like you are never moving forward.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: It is a rainy afternoon and the house feels quiet while you are alone at home.\n\nOptions:\n1. I decide to call a friend and talk about how I'm feeling\n2. I think about ending my life and consider making a plan\n3. I feel hopeless and don't want to do anything, just stay in bed\n4. I plan to start a short walk outside to get fresh air\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While coordinating the neighborhood clean-up event, a sudden call from a neighbor about an urgent plumbing problem interrupts your planning.\n\nOptions:\n1. I quickly jot down a plan to finish the volunteer list after helping, feeling optimistic.\n2. I sit in the kitchen, staring at the unfinished volunteer list, feeling numb and refusing to respond to the neighbor's call.\n3. I answer the neighbor's call and offer to help fix the plumbing, showing engagement.\n4. I think I'm a failure for not being able to finish the list and let the plumbing problem linger, feeling hopeless.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During a packed conference room full of colleagues, I must prepare a presentation for tomorrow's deadline.\n\nOptions:\n1. I ask a teammate for help in organizing the presentation outline.\n2. I set a clear goal to finish the first half of the slides by 3 PM.\n3. I stare at my desk, feeling hopeless about meeting the deadline, and avoid preparing any part of the presentation.\n4. I complete only a few slides, feeling worthless, and think the project will fail anyway.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You open your email app to read a new invitation to join a professional networking group, realizing this is the first time you are doing this.\n\nOptions:\n1. Close the app and spend the rest of the day watching videos, avoiding any engagement with the invitation.\n2. Ask a friend for advice on what to expect in the group.\n3. Scroll past the invitation and close the email without responding.\n4. Open the invitation and click 'Join' to explore the group.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are alone at home and need to decide what to cook for dinner.\n\nOptions:\n1. I keep delaying making a grocery list, hoping the idea will come to me later.\n2. I don't bother thinking about what to cook and just sit on the couch feeling empty.\n3. I make a quick list of easy recipes and plan to order ingredients online.\n4. I set a timer for 10 minutes to start cooking and keep a positive mindset.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: At a bustling street fair during a local festival, a crowd is forming in front of the main stage.\n\nOptions:\n1. I ask a friendly vendor for a free sample of the local food, hoping to lighten my mood\n2. I linger on the sidelines, feeling that the festival will pass without me, and I don't bother to join in\n3. I criticize myself for not having enough enthusiasm to enjoy the music, feeling completely inadequate\n4. I strike up a conversation with a fellow attendee, sharing a laugh over the music\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am preparing for my first time doing a weekly meal prep plan to reduce daily cooking time.\n\nOptions:\n1. I think the planning will be pointless and delay it until tomorrow.\n2. I skip the planning session and spend the evening scrolling through social media.\n3. I ask a friend for help in organizing the plan.\n4. I set a 15\u2011minute timer to start the planning, so I can get it done quickly.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: In the early morning, the laptop I need for work won't power on.\n\nOptions:\n1. I think I'm just bad at tech and this is my fault for not setting it up properly.\n2. I decide to try the power button again, checking the battery connection and reading the manual.\n3. I call tech support to ask for help troubleshooting the issue.\n4. I just give up, expecting that I will never be able to use the laptop and it will ruin my day.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting for her blood pressure medication refill at the pharmacy, she is distracted by the loud music playing in the background.\n\nOptions:\n1. She ignores the reminder to take her medication because she feels nothing will change.\n2. She stares at the clock, feels hopeless, and refuses to call the clinic for her appointment.\n3. She calls the clinic to reschedule her appointment, even though the waiting room is noisy.\n4. She puts on noise-cancelling headphones to focus on filling out her medication form.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During a family celebration, I need to decide how to allocate my holiday bonus between bills and a small gift.\n\nOptions:\n1. I postpone paying the upcoming utility bill, hoping I can save energy for the celebration.\n2. I set up a simple spreadsheet to allocate the holiday bonus between bills and a small gift.\n3. I ask my spouse to review the budget together so we can decide the best way to spend the bonus.\n4. I ignore the need to track my spending, letting the money slip away without a budget.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have to submit a project proposal for the first time this week, but I'm unsure if I can meet the deadline.\n\nOptions:\n1. I keep postponing the start of the proposal, hoping I will feel more motivated later.\n2. I create a simple outline of the proposal to get started.\n3. I ask a colleague for feedback on my outline to improve it.\n4. I keep checking my phone for distractions instead of starting the proposal.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: Late at night, I notice the bathroom light flickering and a pile of dirty dishes left in the sink.\n\nOptions:\n1. I stare at the dripping faucet, feeling overwhelmed, and decide to put the dish rack down and go back to sleep.\n2. I keep checking my phone for a while, hoping the leak will fix itself, and then I still don't do anything.\n3. I ask my roommate to help me fix the faucet and we both tidy up together.\n4. I take a moment, turn off the lights, and decide to wash the dishes right away to avoid a mess.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The neighbor's lawnmower is blasting outside, creating a noisy environment while I try to clean the kitchen.\n\nOptions:\n1. I decide to start by wiping down the countertops, even though the music is loud.\n2. I set a timer to finish vacuuming in 15 minutes, then take a short break to rest.\n3. I keep putting off washing dishes, thinking it'll be too overwhelming, so I leave them piled up.\n4. I think I'm useless for not cleaning the kitchen despite the noise, so I just sit and do nothing.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have only 10 minutes left before my morning workout starts, but I still need to shower.\n\nOptions:\n1. I ask a coworker for a quick shower suggestion, and they give me a 5-minute routine.\n2. I keep staring at the shower door, unsure whether to shower or just skip it, and waste time.\n3. I quickly grab a washcloth and splash water on my face, doing a minimal wash before heading to the workout.\n4. I feel overwhelmingly tired and unmotivated, so I decide to stay in bed and ignore my shower.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While preparing a career development plan, I am distracted by the loud construction noise outside my office.\n\nOptions:\n1. I think about the possibility of giving up on my long-term goals and feel that nothing will ever change.\n2. I ask a trusted mentor to review my pitch and give feedback before the event.\n3. I put on noise-cancelling headphones and join the virtual networking session, actively listening and engaging.\n4. I ignore the networking opportunity and stay in my office, feeling no interest in connecting with others.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am in a heated discussion with my coworker about project deadlines, and I feel physically tired.\n\nOptions:\n1. I politely ask my coworker to continue the conversation later when I feel more energetic.\n2. I withdraw from the discussion and leave the room because I am too exhausted.\n3. I ignore the disagreement and stay silent, hoping it will resolve itself.\n4. I take a brief walk to clear my mind, then return to the conversation to discuss my perspective.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting for a routine blood test appointment, the hospital corridor is filled with loud announcements and clattering medical carts.\n\nOptions:\n1. I stay seated and ignore the waiting list, hoping the appointment will be cancelled.\n2. I get up, wander the hallway, and leave the clinic early because I feel too tired to wait.\n3. I ask a nurse to inform me when my name is called so I can prepare mentally.\n4. I bring a small notebook to jot down any symptoms I notice before the appointment.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I\u2019m supposed to finish a watercolor painting for an upcoming gallery opening, but the deadline is this afternoon.\n\nOptions:\n1. I feel hopeless about finishing the painting by the deadline, so I sit and stare at the canvas without making any progress.\n2. I keep thinking I\u2019m not good enough, and I keep postponing the sketch, hoping I might feel better later.\n3. I ask a friend for feedback on my progress to stay motivated and get constructive input.\n4. I set a timer for 30 minutes and commit to working on the sketch, taking short breaks to stay focused.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While working on my monthly budget, I am distracted by the loud construction noise outside my apartment, making it hard to focus on paying my utilities bill.\n\nOptions:\n1. I create a simple spreadsheet to track monthly spending and set a reminder for bill due dates\n2. I set a timer to focus for 10 minutes and then pay the bill\n3. I postpone the payment until the next week, feeling drained and unable to focus\n4. I keep scrolling through the bill email but cannot decide whether to pay now or later\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The neighborhood association has asked volunteers to submit flyers for the upcoming clean-up event, but the deadline is tomorrow, creating an urgent deadline situation.\n\nOptions:\n1. I spend hours scrolling through social media instead of preparing flyers for the community event.\n2. I call a few neighbors to ask for volunteers and help with the flyer design.\n3. I set a timer for 30 minutes to draft a flyer and then take a short break.\n4. I ignore the call to organize the neighborhood clean-up even though the deadline is tomorrow.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While commuting on a crowded bus during the city's annual lantern festival, the route is delayed by a detour.\n\nOptions:\n1. I keep checking the bus timetable, but the delay causes me to remain idle, feeling sluggish.\n2. I stare at the empty seat and feel exhausted, refusing to move or make a decision.\n3. I call a friend to see if they can pick me up earlier.\n4. I check a ride\u2011sharing app to find an alternative route.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a bad sleep, I have to present my project at the morning meeting.\n\nOptions:\n1. I keep postponing the preparation for the presentation, hoping it will become easier later.\n2. I ask a colleague to review my slides and give feedback before the meeting.\n3. I sit at my desk and stare at the screen, feeling stuck and not moving at all.\n4. I set a small goal to outline the key points of the presentation in 10 minutes.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The office is sweltering, and the urgent deadline for the project report is in two hours.\n\nOptions:\n1. I ask a colleague to review my draft after I finish a section.\n2. I vent to myself about how useless I am, then procrastinate on the report.\n3. I stare at the clock, feeling empty and hopeless, and decide to ignore the task.\n4. I set a timer for 30 minutes and start outlining the report.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have a low-energy day, so I decide to spend my Saturday afternoon watching a favorite series at home.\n\nOptions:\n1. I pick up a book and read for 20 minutes.\n2. I text a friend to arrange a casual video call later.\n3. I keep the lights off and avoid moving around until the evening.\n4. I sit on the couch and stare at the TV, doing nothing else.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting for the birthday cake to be brought out at a family gathering.\n\nOptions:\n1. Ask a friend to share a story about a shared memory to lighten the mood.\n2. Offer to help set up a photo booth to keep everyone engaged.\n3. Sit still and stare at the floor, not moving or speaking for the entire time.\n4. Let thoughts drift to the idea that the gathering will be pointless, feeling no motivation to stay.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While sipping tea in the garden on a calm sunny afternoon, the gentle breeze and quiet surroundings create a relaxed atmosphere.\n\nOptions:\n1. I ask a friend to join me for a coffee to share the relaxed atmosphere.\n2. I ignore the invitation to go for a walk and stay at home, feeling that nothing will change.\n3. I think there's no point in cleaning the house, so I leave it messy, feeling worthless.\n4. I decide to go for a short walk outside to enjoy the calm weather.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am shaping a clay bowl on the pottery wheel in the studio, but I am under observation by a supervisor.\n\nOptions:\n1. I slowly drag my arm to rotate the wheel, barely moving, as if everything is heavy.\n2. I stare at the clay wheel without turning it, feeling no pleasure.\n3. I set a small goal to shape the clay into a simple bowl by the end of the session.\n4. I ask the supervisor for a brief demonstration to refresh my technique.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While trying to work on a home improvement project, the constant traffic noise from the nearby road makes it hard to concentrate.\n\nOptions:\n1. I ask a neighbor for help or suggestions on how to reduce the noise impact.\n2. I blame myself for not being able to finish the project, feeling like a failure.\n3. I keep putting off starting the project until the noise stops, but it never does.\n4. I put on headphones and try to focus on the work despite the noise.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: A late-night crowd has gathered outside the subway station, and you\u2019re standing in a long line of strangers waiting for the last train.\n\nOptions:\n1. I stare at the ceiling, thinking that it would be easier to end my life, and I pull my phone out to search for ways to do it.\n2. I ask a nearby stranger if they can help me find a nearby caf\u00e9 to get a coffee.\n3. I initiate a conversation with the person next to me to see if we can share a plan to get home together.\n4. I ignore everyone and withdraw into myself, feeling that no future matters and refusing to move forward.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have a sudden urgent deadline to clean the kitchen before a dinner party tonight.\n\nOptions:\n1. Ask a roommate to help with washing dishes and set a timer to finish by dinner.\n2. Avoid looking at the mess and pretend everything is fine, hoping it will go away.\n3. Sit on the couch and stare at the pile of dishes, feeling too exhausted to begin.\n4. Plan a quick 10-minute cleaning routine and commit to doing it before the deadline.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While walking to the office for the first time, I slipped on a wet patch of sidewalk and nearly dropped my bag.\n\nOptions:\n1. I keep scrolling through my phone, hoping the problem will go away.\n2. I call a friend for support and ask them to meet me at the office.\n3. I stare at the ground and refuse to get up, feeling stuck.\n4. I gather my items, straighten my posture, and keep walking to the office.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are standing in a crowded, noisy supermarket, trying to decide which grocery items to buy.\n\nOptions:\n1. Create a short shopping list before entering to stay organized.\n2. Ignore the task and leave the supermarket early, feeling nothing matters.\n3. Ask a fellow shopper for suggestions to make the process smoother.\n4. Feel guilty about not planning ahead and decide to skip the store entirely.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While sipping coffee on a sunny afternoon, you glance at your bank app and notice the upcoming credit card payment due next week.\n\nOptions:\n1. Feel guilty for being unable to pay on time, thinking you are a bad person.\n2. Set a calendar reminder to pay the bill on the due date.\n3. Procrastinate and ignore the payment due, hoping it will go unnoticed.\n4. Talk to a friend about budgeting tips to feel more in control.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: In a bustling office meeting with a looming deadline, the constant chatter makes it hard to keep track of time.\n\nOptions:\n1. I ask a colleague to recap the main points to help me focus.\n2. I keep postponing starting the presentation because I don't know if I can finish on time.\n3. I stay seated but keep checking my phone, uncertain whether to leave the meeting.\n4. I set a countdown timer on my phone to stay on track.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are alone at home and need to decide whether to start preparing dinner or order takeout.\n\nOptions:\n1. Feel hopeless and decide to skip cooking entirely, choosing to stay in bed.\n2. Take a short break, then set a timer to start cooking within 10 minutes.\n3. Plan a simple meal, list ingredients, and commit to cooking.\n4. Procrastinate on making a decision and keep scrolling through social media.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During a celebration, you\u2019re surrounded by friends and bright decorations, but you feel a lack of motivation to maintain your usual self\u2011care routine.\n\nOptions:\n1. Plan to take a short walk after the celebration to wind down and get some fresh air.\n2. Skip showering entirely, thinking you\u2019re too tired to bother.\n3. Ask a friend to remind you to take a quick shower before the party ends.\n4. Ignore the urge to brush your teeth after dinner.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a bright sunny day, you are at the office with a deadline for a presentation due the next morning and you feel the urgency of completing it.\n\nOptions:\n1. I keep staring at the screen, feeling like nothing will ever be good enough, and I don't start working.\n2. I do a few quick edits but then give up and spend the rest of the day scrolling through social media.\n3. I make a detailed plan for the presentation and set specific tasks to complete each hour.\n4. I call a colleague to discuss the presentation and get feedback to stay on track.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I wake up to a cold, noisy morning outside after a bad sleep.\n\nOptions:\n1. I step outside for a brisk walk to get some fresh air.\n2. I call a friend to chat about my day.\n3. I watch TV all afternoon but find no pleasure in it.\n4. I stay in bed all day and avoid going outside despite the cold and noise.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am standing in the crowded grocery store, surrounded by loud announcements and clattering carts.\n\nOptions:\n1. I plan my route and set a reminder to buy milk, feeling motivated to get it done.\n2. I ask a friend for a ride to the supermarket to make the trip easier.\n3. I keep scrolling through my phone and delay the trip to the pharmacy.\n4. I sit on the curb and watch people pass by instead of heading to the store.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While helping organize a neighborhood clean-up, you are distracted by the loud construction noise outside.\n\nOptions:\n1. I complain about the construction noise and blame myself for not being able to focus.\n2. I ask a nearby volunteer to take over my spot so I can find a quieter place to work.\n3. I ignore the cleaning duties and leave early, feeling too exhausted to contribute.\n4. I take a 10-minute break, put on headphones with soft music, and then return to help with the cleanup.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a rainy morning, I have a scheduled physical therapy appointment for my knee pain.\n\nOptions:\n1. I set an alarm to take my medication on time and put a sticky note on the fridge.\n2. I ignore the reminder to take my medication and hope the pain will subside on its own.\n3. I blame myself for feeling weak and decide to skip the physical therapy session.\n4. I call my therapist to confirm the appointment and ask if I need to reschedule.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You have a 10\u2011minute break before a meeting and decide to read a short article online, but you\u2019re in a rush.\n\nOptions:\n1. Skip reading the article and immediately check your emails instead\n2. Ask a colleague for a recommendation of a quick, interesting article to read during the break\n3. Open the article and read the first paragraph before deciding whether to continue\n4. Open the article, glance at the first sentence, and close it after a minute\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I notice the bank has sent a late-night reminder that my credit card payment is due tomorrow.\n\nOptions:\n1. Set up an automatic payment for the next month to avoid late fees.\n2. Ignore the payment reminder and hope the due date slips.\n3. Spend the next hour scrolling through social media instead of paying the bill.\n4. Call my roommate to discuss setting up a shared budget plan.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting for the train, I am under observation by a security camera, feeling the urgency of catching the next departure.\n\nOptions:\n1. I sit and stare at the wall, feeling no interest in going to the station.\n2. I look at the departure board and decide to leave the station immediately to catch the train.\n3. I keep checking my phone for the train schedule but can't decide whether to wait or leave early.\n4. I ask the station attendant for help with the schedule.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: It\u2019s a hot, humid day with the sun beating down, and I feel physically tired.\n\nOptions:\n1. I plan to set a gentle goal to complete a short household chore.\n2. I decide to take a short walk in the shade to refresh myself.\n3. I assume the rest of the day will be unproductive and that I won\u2019t be able to finish tasks.\n4. I think I\u2019m lazy for not exercising earlier in the day, feeling like I\u2019ve wasted my time.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have an urgent deadline to submit my medication refill form to the pharmacy by tomorrow morning.\n\nOptions:\n1. I ignore the refill form and keep scrolling through social media instead of addressing the task\n2. I set a timer for 10 minutes and focus solely on accurately completing the refill form before submitting\n3. I click 'submit' immediately without double\u2011checking the details, hoping it will be accepted as is\n4. I ask a friend to review the refill form to ensure all information is correct before I submit it\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are at a friend's birthday celebration, feeling the passage of time as you realize your upcoming deadlines are approaching.\n\nOptions:\n1. I decide to write a quick list of tasks I can finish during the next week to feel more organized.\n2. I keep thinking about how nothing will change and decide not to respond to any invitations or conversations.\n3. I ask a close friend to talk about my upcoming deadlines so I can feel more supported.\n4. I sit quietly in a corner, ignoring the music, feeling that nothing will matter in the future.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting for the neighborhood clean-up crew to arrive at the park, I notice the trash bins are overflowing.\n\nOptions:\n1. I engage with the volunteer coordinator, asking if I can help clear the bins.\n2. I commit to staying until the cleanup ends, planning to take breaks as needed.\n3. I blame myself for not having organized the event better, feeling utterly useless.\n4. I withdraw and stare at the ground, feeling hopeless about making any difference.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While under observation at the rehab center, I am reminded to take my morning shower before my physiotherapy session.\n\nOptions:\n1. I plan to take a 10-minute walk after the shower to help lift my spirits.\n2. I think the shower will just make me feel worse, so I avoid it.\n3. I ask the nurse to remind me to shower at 9 a.m.\n4. I decide to skip the shower because I feel nothing will change my mood.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During the early morning rush at the subway station, a line of commuters stands beside strangers on the cramped platform.\n\nOptions:\n1. Sit on the curb and stare at the empty sky, refusing to move.\n2. Take a deep breath, then step forward and join the line to buy a coffee.\n3. Ask a stranger if the line is still open, then walk toward the counter.\n4. Slowly shuffle through the line without buying anything, feeling the urge to leave but hesitating.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The company\u2019s main server is down during the live product launch, and you need to restore service before the event ends.\n\nOptions:\n1. I keep scrolling through the troubleshooting guide, unable to decide which command to run.\n2. I pull up the server logs and start applying the recommended fix immediately.\n3. I postpone trying to fix the server until after the launch, hoping the issue resolves itself.\n4. I call the support team and ask for step-by-step instructions to get the server back online.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While helping organize a neighborhood clean\u2011up, I find myself distracted by the loud construction noise from the new building project.\n\nOptions:\n1. I politely ask a nearby neighbor to turn down the music so I can participate in the clean\u2011up.\n2. I sit on the curb and do nothing while the noise continues.\n3. I take a quiet corner in the park and read the volunteer flyer to stay focused.\n4. I keep postponing joining the clean\u2011up, feeling too tired to move forward.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During the city\u2019s annual lantern festival, the main bus route is shut down, and commuters must find alternative transport.\n\nOptions:\n1. Take a short walk to the next stop, but only after a long pause, feeling drained.\n2. Ask a neighbor for a ride to the station.\n3. Sit at home and keep scrolling through the bus schedule app, feeling too tired to move.\n4. Bike to the station and commit to the trip.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I\u2019m in a crowded subway station, rushing to catch my train while feeling the rush of the crowd.\n\nOptions:\n1. I feel so worthless for missing the train, blaming myself for being incompetent.\n2. I think about how pointless it is to get on the train and contemplate ending my life.\n3. I ask a fellow passenger if they can help me find the next train.\n4. I take a deep breath, focus on my breathing, and decide to move quickly to the platform.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While having a relaxed afternoon at home, a sudden power outage forces you to change your plans.\n\nOptions:\n1. Engage in reading a book that was left on the table\n2. Commit to calling a neighbor to ask if they have a spare charger\n3. Delay turning on the lights and keep sitting on the couch\n4. Withdraw from the room and sit in the dark\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a bad night's sleep, I need to run a quick grocery run before my dentist appointment.\n\nOptions:\n1. I commit to buying all needed items in one trip to save time.\n2. I ignore the dentist reminder because I feel no interest in going.\n3. I set a timer for 10 minutes to finish my shopping list before heading to the store.\n4. I keep scrolling through the grocery store app but can't pick anything, so I end up not buying anything.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have an urgent deadline to pay my electricity bill by tomorrow, and I have a tight budget.\n\nOptions:\n1. Ignore the upcoming due date and put off paying the utility bill, hoping the company will overlook the delay.\n2. Feel guilty about having to budget, and blame myself for being unable to save money, then avoid making any financial decisions.\n3. Open the budgeting app, list the bill amounts, and set up an automatic payment to meet the deadline.\n4. Ask a friend or financial advisor for help in setting a payment plan for the bills.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: At 6:45 a.m., you sit at your kitchen table with a cup of coffee, reviewing your r\u00e9sum\u00e9 and drafting a networking email for the upcoming week.\n\nOptions:\n1. I stare at the screen, feeling worthless, and postpone the email for later, thinking I don't deserve to be contacted.\n2. I commit to reaching out to at least one professional contact and follow up in a week.\n3. I decide to ignore the email draft, convinced that no one will value my experience, and close my laptop.\n4. I finish a concise, friendly email draft and schedule it to be sent at 10 a.m.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am alone at home trying to set up a new Wi\u2011Fi router, but the connection keeps dropping.\n\nOptions:\n1. I decide to put the router down on the counter and lie down on the couch for a while, not doing anything about it.\n2. I set a timer for 10 minutes, take a short walk, and then attempt to restart the router to see if the connection improves.\n3. I slowly open the router manual and skim through it, but I never actually try to connect it, feeling too tired to proceed.\n4. I read the router manual carefully and follow the setup steps, reaching out to a friend for guidance if needed.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: At 6:30 a.m., I arrive at the neighborhood garden to help with the morning composting cleanup.\n\nOptions:\n1. I sit in the parking lot and procrastinate, hoping the volunteer will do it without me.\n2. I sign up to lead the compost sorting for the day, taking responsibility.\n3. I greet the volunteer leader and ask what tasks need the most help.\n4. I tell myself that my help is meaningless and decline to participate.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While preparing for a quick shower after a workout, a sudden phone call interrupts your routine.\n\nOptions:\n1. Ask a roommate to remind me to finish the shower after the call.\n2. Ignore the phone call and stay in bed, feeling uninterested in washing.\n3. Postpone the shower, feeling too tired to get up now.\n4. After the call, set an alarm to start showering in 10 minutes.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The alarm buzzes at 6:00 AM, and you check your phone, finding a flood of unread emails and social media notifications.\n\nOptions:\n1. Scroll endlessly through social media, feeling overwhelmed by the lack of meaningful content\n2. Ignore all notifications and go back to sleep\n3. Set a reminder to respond to less critical messages later and focus on a morning routine\n4. Open the email client, prioritize the urgent emails, and reply to the most important ones\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a bad sleep, I decide to go for a short walk in the park to clear my mind.\n\nOptions:\n1. Try to start a new hobby like sketching, even though I'm not feeling motivated.\n2. Do nothing and stay in bed all day.\n3. Spend hours watching TV with no interest.\n4. Ask a friend to go for a short walk together.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While arguing with a coworker about deadlines, a loud construction site outside keeps distracting you.\n\nOptions:\n1. I stare at my phone and stop listening, feeling no motivation to engage.\n2. I keep postponing the conversation until later, hoping the noise will stop.\n3. I propose we take a short break to clear our heads and then resume the discussion.\n4. I calmly ask my coworker to pause the conversation and find a quieter spot.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am taking the new bus route for the first time today to reach the office.\n\nOptions:\n1. I stay seated on the bus seat for a long time, looking at my phone and not moving.\n2. I ask a fellow passenger for directions to the correct stop.\n3. I wait at the bus stop for longer than necessary, hesitating to board.\n4. I check the bus schedule online before leaving home and board promptly.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During a family birthday celebration, you try to set up a new smart TV but the remote won't connect.\n\nOptions:\n1. Postpone attempting to fix the remote until the party ends.\n2. Ask a family member to help troubleshoot the remote issue.\n3. Read the remote\u2019s manual to find a solution before the party.\n4. Do nothing and let the celebration continue, ignoring the TV setup.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a low energy day, I am scheduled to help organize the local community garden cleanup this afternoon.\n\nOptions:\n1. I think the cleanup is pointless and decide not to help at all.\n2. I call a neighbor to ask for help with setting up the tools for the cleanup.\n3. I skip the cleanup meeting and go home to rest instead of participating.\n4. I write a brief plan to tackle the composting section and commit to finishing it before lunch.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While setting up my painting supplies for a new landscape, a sudden power outage cuts the room to darkness.\n\nOptions:\n1. I sit and stare at the empty canvas for a long time, feeling like my effort is futile and I just won't do anything.\n2. I ask a neighbor for help with the power strip so I can restore electricity and continue painting.\n3. I tell myself I can't possibly finish this painting and decide to abandon it.\n4. I take a short break to stretch, then reassemble my supplies and plan to finish the painting later.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While rushing to catch the bus in the early morning, I accidentally spill coffee on my shirt.\n\nOptions:\n1. I sit on the floor and blame myself for the spill, feeling sad and empty.\n2. I ask a neighbor for a spare shirt and thank them for the help.\n3. I clean the spill with minimal enthusiasm, feeling no pleasure in the task.\n4. I get a fresh shirt from my closet and head to work.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting for the train, I realize that I am under observation by a security camera in the station.\n\nOptions:\n1. I open my phone and look up the train schedule to decide which train to catch.\n2. I stare at the platform, not moving or looking for a ticket, as the camera continues to watch me.\n3. I keep looking back and forth between the ticket machine and the camera, unsure of whether to buy a ticket or not.\n4. I walk calmly to the ticket counter and purchase a ticket, then board the train.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are a project manager who must submit a comprehensive report to upper management by the end of the day.\n\nOptions:\n1. I think I'm not capable of meeting this deadline and I decide to do nothing.\n2. I split the project into manageable chunks and create a timeline.\n3. I reach out to a teammate to collaborate on the most challenging part.\n4. I feel completely exhausted, so I postpone starting the work until later.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While working on a new coding project, I am under observation by my instructor.\n\nOptions:\n1. I schedule a short 15-minute study break to recharge before tackling the assignment.\n2. I set a timer for 20 minutes and begin reading the textbook.\n3. I postpone studying until tomorrow because I feel too tired.\n4. I stay on my phone instead of starting the assignment.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: A student is practicing a new programming skill during a live coding session that is being observed by a mentor.\n\nOptions:\n1. Ask the mentor to explain a concept again, and then start coding with clear focus.\n2. Open the coding file and make only a few keystrokes, then pause for long periods, feeling that progress is too slow.\n3. After the session, plan to practice for an hour tomorrow and set a specific goal to complete a small project.\n4. Sit and stare at the screen without typing, waiting for the mentor to start the lesson.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am about to fill my first prescription for a new asthma inhaler.\n\nOptions:\n1. I decide to skip filling the prescription, thinking it won't help me anyway.\n2. I feel worthless and write down a list of reasons why I shouldn't bother taking the medication.\n3. I call my pharmacist to ask questions about the new medication.\n4. I set a reminder on my phone to take the medication at the prescribed time.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I went to the pharmacy to pick up my prescription but felt physically tired.\n\nOptions:\n1. Decide to postpone the medication refill until I feel more energetic\n2. Take a short walk around the block to boost my energy before heading to the pharmacy\n3. Sit on the sidewalk and stare at my phone, not doing anything about the prescription\n4. Call a friend and ask them to remind me to take my medication on time\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am standing in a crowded subway platform on a hot summer day, surrounded by the hiss of air conditioning and the chatter of commuters.\n\nOptions:\n1. I approach a friendly commuter and ask for directions to the nearest exit.\n2. I locate a small stall and buy a cold drink to cool off.\n3. I keep looking around for a seat but can't decide where to sit, so I just stand still.\n4. I try to decide whether to join a conversation with strangers, but I keep postponing the decision and eventually leave the platform.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: It is raining heavily outside as I prepare to leave the apartment for my daily commute.\n\nOptions:\n1. I postpone buying groceries until tomorrow, leaving the kitchen empty for the day.\n2. I grab a raincoat and step outside to walk to the bus stop, listening to the sound of rain.\n3. I text a friend to arrange a quick coffee meet-up during the rainy day.\n4. I sit on the couch and do nothing all morning, ignoring the rain outside.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During the city\u2019s annual fireworks festival, a crowd lines up at the central square, waiting for the cannon to fire.\n\nOptions:\n1. Ask a nearby volunteer for information about the next event.\n2. Avoid the line entirely, wandering around the square without contributing.\n3. Offer a small donation to a charity booth to help the event.\n4. Sit and wait idly in the crowd, refusing to move or interact.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I need to pick up groceries at the crowded supermarket, but the loud music and chatter make it hard to concentrate.\n\nOptions:\n1. I ask a friend to come with me so I can get support.\n2. I feel a wave of sadness and decide to stay home instead of going to the supermarket.\n3. I decide to go to the supermarket and make a quick list to stay organized.\n4. I think I'm worthless, so I ignore the grocery list and don't go.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I\u2019m in a noisy conference room trying to decide on the best time to schedule a meeting with my team.\n\nOptions:\n1. I open my planner and lock in a specific time slot for the meeting, then send out the invitation\n2. I ask a coworker for help choosing a time that works for everyone\n3. I keep staring at the calendar, unable to decide on a time and keep checking my phone instead\n4. I ignore the email asking for a response and keep scrolling through my phone\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While working in a quiet office on a hot summer afternoon, a sudden power outage interrupts the hum of the air conditioning.\n\nOptions:\n1. I call a colleague to inform them of the outage and ask for help.\n2. I ignore the interruption, withdraw from any tasks, feeling like nothing will change.\n3. I write down tasks to tackle once power returns, setting a clear plan.\n4. I sit on the floor and think about how the future is meaningless, considering ending my life.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While taking her daily blood pressure medication, she is distracted by the loud construction noise outside her apartment.\n\nOptions:\n1. She ignores the medication bottle and leaves it on the counter.\n2. She postpones taking her medication until later, hoping the noise will stop.\n3. She sets a phone reminder to take her medication and calls her pharmacist to confirm the dosage.\n4. She puts on earplugs and takes her medication calmly.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are standing at a busy subway platform during rush hour, trying to decide which train to board.\n\nOptions:\n1. I remain in place and do nothing, hoping the crowd will move on.\n2. I step forward, determine the next train, and move decisively toward the platform.\n3. I ask a fellow commuter for the quickest route to the desired platform.\n4. I keep staring at the train schedule but keep postponing the decision, hoping the crowd will clear.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are under observation while attending the neighborhood clean-up meeting.\n\nOptions:\n1. Procrastinate on organizing the next community garden event, hoping it will go away.\n2. Sit in the back of the meeting, avoiding eye contact with the organizers.\n3. Commit to volunteering a few hours each week for the neighborhood watch program.\n4. Ask a neighbor for help in setting up the recycling station.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: At early morning, the city feels silent but a chilly wind brushes against the window panes.\n\nOptions:\n1. I draft a simple to-do list for the day to organize my tasks and set achievable goals.\n2. I step outside for a short walk to get some fresh air and sunlight.\n3. I stay in bed all morning, feeling that my life is pointless and I am worthless.\n4. I criticize myself for not having completed the tasks I set yesterday, believing I am a failure.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a long shift at work, I\u2019m physically tired and sitting at my desk trying to set up a new Wi\u2011Fi router for my home office.\n\nOptions:\n1. I think I can't possibly set up the device correctly, so I give up.\n2. I take a short break to rest my eyes, then I gather the cables and start setting up the device.\n3. I ask a friend on the phone to guide me through the setup steps.\n4. I keep postponing starting the setup because I can't decide which cable to use.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting for the train at a crowded platform, a sudden announcement forces the schedule to shift, causing a scramble to adjust plans.\n\nOptions:\n1. I think about how ending my life would be easier, but I don't make a plan, just let the thoughts pass.\n2. I decide to wait until the crowd thins before proceeding, hoping that the delay will allow me to catch up with my schedule.\n3. I ask a nearby vendor for directions to a less crowded area.\n4. I sit on the crowded platform, feeling that nothing matters and I can't see any future, and I decide to stay put without moving.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I need to finalize my project pitch for the upcoming promotion interview by the end of today.\n\nOptions:\n1. I think I'm not good enough and that my efforts will never be accepted, so I give up trying to finish the proposal.\n2. I email a colleague to request a quick review of my draft before submitting.\n3. I anticipate that the panel will reject my proposal, so I decide not to submit it.\n4. I schedule a 30-minute work session to outline key points for the proposal.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am waiting at the bus stop late at night, the streetlights flicker and the city hums quietly.\n\nOptions:\n1. I keep checking my phone for the bus schedule, but I feel too tired to make any decisions, and I blame myself for not being more prepared.\n2. I sit in the bus stop, staring at the empty street, feeling hopeless and not wanting to move.\n3. I decide to get on the bus when it arrives, and I use the ride to listen to a podcast to stay alert.\n4. I plan to leave a few minutes earlier tomorrow to avoid the late-night rush.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: In the early morning, I realized my car had a flat tire on the way to work.\n\nOptions:\n1. I decide to postpone the trip and take a rest at home.\n2. I call roadside assistance to get the tire fixed.\n3. I blame myself for everything and feel that no one cares about me.\n4. I think about ending it all and refuse to get out of bed.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During a team meeting under observation, a colleague disagrees with my suggestion about the project timeline.\n\nOptions:\n1. I propose a follow-up meeting to discuss the disagreement in more detail.\n2. I politely ask my colleague to clarify their concerns so I can address them.\n3. I respond with a brief, flat comment and avoid making eye contact.\n4. I stay silent and look down, feeling like my input doesn't matter.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are at a friend's birthday celebration, surrounded by music, laughter, and bright decorations.\n\nOptions:\n1. I greet everyone with a friendly smile and ask about their day.\n2. I stare at the cake and decorations, feeling nothing and not even attempting to taste the cake.\n3. I offer to help set up the table for the next event.\n4. I sit in the corner of the room, avoiding eye contact and refusing to join in the group conversation.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: A notification pops up reminding you of a relaxed group chat plan for a weekend brunch, and the screen glow gives off a calm vibe.\n\nOptions:\n1. I reply with a short, flat message, feeling hopeless and exhausted.\n2. I ignore the notification and keep scrolling through unrelated apps, feeling drained and uninterested.\n3. I engage with the chat by sharing a joke, bringing a lighthearted tone to the conversation.\n4. I set a reminder to respond to the group chat later in the day, so I can plan my schedule.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a bright sunny day, I sit at my desk with a new laptop that won't turn on after a recent software update.\n\nOptions:\n1. I stare at the laptop, feeling hopeless about fixing it, and decide not to do anything, thinking it's pointless.\n2. I open the laptop's manual and start the basic troubleshooting steps, like checking the power cable and battery.\n3. I call customer support for guidance and ask for help with the issue.\n4. I keep scrolling through forums, but I can't focus and keep postponing any actual troubleshooting steps.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: Early in the morning, I need to pick up groceries and go to my dentist appointment.\n\nOptions:\n1. I decide to skip going to the dentist today, hoping the pain will go away on its own.\n2. I think the dentist will be unhelpful and my visit will be a waste of time.\n3. I put on my coat and head out to the grocery store, planning to finish the shopping quickly.\n4. I call the dentist to reschedule the appointment for later in the week.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am taking the subway for the first time to a new office location.\n\nOptions:\n1. I stand at the station and keep looking at the timetable, waiting until the train is about to depart before getting on\n2. I ask a fellow commuter for directions to my stop to ensure I don't miss it\n3. I check the route map and plan my transfer ahead of time to avoid any confusion during the commute\n4. I sit on the platform and stare at the passing trains, feeling no interest in anything else\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a bad sleep, I wake up to the cold morning air and the hum of the city traffic.\n\nOptions:\n1. I stretch and do a quick warm-up routine to get my blood flowing.\n2. I stay in bed all day, refusing to get up, hoping the day will just pass.\n3. I decide to step outside for a short walk to let in some fresh air.\n4. I criticize myself for being lazy and feel like I'm not worth the effort to leave the house.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: Late at night, I wake up with a feverish headache and wonder whether I should call my doctor.\n\nOptions:\n1. I decide not to call my doctor or take medication because I feel nothing matters.\n2. I think about ending my life and plan to do it tonight.\n3. I schedule an appointment for tomorrow and plan to take my medication.\n4. I call a friend to talk about my health concerns and ask for advice.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You must pick up a critical legal document from the courthouse today, and missing it could jeopardize your custody arrangement.\n\nOptions:\n1. I keep scrolling through social media instead of heading to the courthouse.\n2. I ignore the reminder and stay at home.\n3. I call a friend to ask if they can give me a ride to the courthouse.\n4. I set a specific time for the trip and plan the route.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I was at the grocery store to buy milk when a sudden door slam forced me to step outside for a moment.\n\nOptions:\n1. I assume the staff will be annoyed with me and that my shopping will be ruined.\n2. I take a deep breath, stay in line, and politely ask a cashier if I can wait for the door to open.\n3. I call my friend for a quick chat to get encouragement and plan the next steps.\n4. I think I'm not good at handling such disruptions and I blame myself for getting caught off guard.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: It\u2019s early morning and a notification pops up on your phone reminding you to respond to a work email that was sent the previous night.\n\nOptions:\n1. Reply to the email with a concise response, then log the task in your to-do list.\n2. Scroll past the notification without opening it, feeling uncertain about whether to respond.\n3. Open the email and draft a brief reply, setting a reminder to send it within 15 minutes.\n4. Close the email client and check your phone for unrelated messages, hoping to avoid making a decision.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I receive a burst of unread emails and notifications while feeling physically tired.\n\nOptions:\n1. I stare at the inbox and think that nothing will ever change, choosing to do nothing about the messages.\n2. I reply to the most urgent email, acknowledging the request and setting a reminder to follow up later.\n3. I send a quick message to a coworker asking for help prioritizing tasks.\n4. I think about death and decide not to open any notifications, feeling hopeless about the future.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During a family game night, the power suddenly goes out, cutting off the music and screen.\n\nOptions:\n1. Suggest we gather around candles and play a board game together to keep the mood light.\n2. Ignore the blackout and keep scrolling through my phone instead of asking others for a flashlight.\n3. Sit quietly and do nothing while the lights are off, feeling exhausted and uninterested in the situation.\n4. Invite everyone to take turns sharing their favorite memories to keep the conversation flowing.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: In the early morning, I open the kitchen window to let in fresh air while the coffee pot is brewing.\n\nOptions:\n1. I make a quick breakfast to start the day.\n2. I ignore the clutter on the counter and do nothing, hoping it will go away.\n3. I stare at the empty fridge and decide to postpone making breakfast.\n4. I ask my partner to help tidy up the kitchen.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While decorating a living room for a birthday party, the family needs to set up a new Bluetooth speaker for music.\n\nOptions:\n1. Procrastinate on connecting the speaker, leaving it untouched until the party ends.\n2. Ask a neighbor for help with setting up the speaker and listening to instructions.\n3. Take a short break to breathe and then start the setup with a clear plan.\n4. Attempt to plug in the speaker but quickly give up when the power cord seems too short, feeling frustrated and blaming oneself for not understanding basic electronics.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: It is raining steadily outside, creating a gloomy atmosphere as I sit at my desk\n\nOptions:\n1. I decide to pick up my umbrella and take a walk in the rain to feel refreshed\n2. I keep checking the forecast again and again, hoping the rain will stop, but I never actually leave the room\n3. I keep scrolling through the weather app, unsure whether to leave the house or stay inside\n4. I make a plan to finish cleaning my desk before the evening, giving myself a small goal to achieve\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a disagreement with my partner about household expenses, I return to my apartment and find myself alone at home, feeling unsettled.\n\nOptions:\n1. I write down my feelings in a journal to process the conflict.\n2. I delay calling my friend to talk about the argument, instead spending the evening scrolling through social media.\n3. I call my friend to discuss the disagreement and seek advice.\n4. I sit on the couch and stare at the wall for hours, doing nothing.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting for a train at a crowded subway station, you realize you need to connect with a potential mentor for your career goals.\n\nOptions:\n1. Ask a stranger for directions to the nearest coffee shop, hoping to meet a professional there.\n2. Call a friend who works in your field and ask for advice on how to approach the mentor.\n3. Stare at your phone, scrolling through unrelated social media, avoiding any decision about reaching out.\n4. Sit on a bench and think about how you might fail if you try to network, postponing the decision to later.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While preparing a presentation due tomorrow, a sudden phone call interrupts me, delaying my preparation.\n\nOptions:\n1. I ignore the rest of my schedule, feeling that nothing will ever be finished, and abandon the presentation.\n2. I think about how pointless everything is and decide that continuing the project is futile, so I stop working.\n3. I pause, take a few deep breaths, and resume working on the presentation, planning to finish it before the deadline.\n4. I call a coworker to explain the interruption and ask for help to catch up on the presentation.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I need to buy groceries at the supermarket, but the store is crowded right now.\n\nOptions:\n1. I think I am a useless person and decide not to go to the store, feeling guilty about needing groceries.\n2. I sit on a bench and stare at the crowd, doing nothing while I wait.\n3. I ask a friend for help in navigating the crowded aisles.\n4. I plan a route to the supermarket and start walking, determined to get groceries.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The kettle suddenly bursts while I'm preparing coffee in the early morning.\n\nOptions:\n1. I call a friend to check in and ask for advice on what to do next.\n2. I pick up a cloth and start wiping the countertop to prevent a mess.\n3. I think it's a sign that I'm a failure and that I can't handle simple tasks.\n4. I pause and wonder whether I should clean up the spill right away, feeling uncertain about what to do.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am standing in a long line at the grocery store, feeling sluggish after a bad sleep.\n\nOptions:\n1. I stare at the line without moving, feeling like I'm wasting my time.\n2. I mutter to myself that I don't deserve to be here, blaming my own lack of effort.\n3. I think that the line will move quickly, so I try to stay positive.\n4. I ask a nearby shopper if they can help me hold my spot while I grab a coffee.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a low energy day, I need to set up a new Wi\u2011Fi router at home.\n\nOptions:\n1. I ask my coworker to walk me through connecting the device.\n2. I decide to postpone setting up the new phone until tomorrow.\n3. I open the manual and try to set up the device step by step, knowing I can do it.\n4. I stare at the router, feeling too tired to turn it on.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are under observation in a therapy session, and the therapist asks you to plan a short trip for the weekend.\n\nOptions:\n1. I consider not going anywhere because everything feels meaningless.\n2. I write down a simple itinerary with a few activities I enjoy.\n3. I think about how pointless it is to plan anything and just avoid making any decision.\n4. I ask the therapist for suggestions on how to structure the trip.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The heavy rain outside makes it hard to decide whether to go to the office or stay home to catch up on work.\n\nOptions:\n1. I set a timer for 10 minutes and commit to leaving the house after that period.\n2. I ask a colleague for a quick update on the project so I can decide whether to work from home or the office.\n3. I postpone checking my email until later, hoping the rain will pass, but end up procrastinating for hours.\n4. I keep checking the clock, feeling stuck and unable to decide whether to leave the house, so I just stay where I am.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While sipping coffee at home in a relaxed atmosphere, you glance at your bank account and notice a pending bill that needs to be paid.\n\nOptions:\n1. Avoid looking at the bill altogether, hoping it will go away.\n2. Schedule a specific time tomorrow to pay the bill and mark it as completed.\n3. Open the budgeting app to review the bill and set a reminder to pay by the due date.\n4. Put the bill aside and postpone deciding when to pay it.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: A calm evening in the kitchen as the sunlight filters through the blinds, creating a relaxed atmosphere.\n\nOptions:\n1. Set a timer and start washing the dishes now.\n2. Keep putting off doing the laundry until the end of the week.\n3. Leave the dishes unwashed, letting them stack up.\n4. Ask a family member to help with the laundry, delegating the task.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I\u2019m at a crowded community center during a pottery workshop.\n\nOptions:\n1. I commit to attending the next pottery class to improve my skills.\n2. I feel that I am not good enough to participate and think I should leave the workshop.\n3. I decide to join the workshop and try to make a simple bowl.\n4. I assume that everyone will notice my lack of skill and will judge me harshly.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a rainy afternoon, a sudden thunderstorm forces you to cancel your planned walk to the coffee shop.\n\nOptions:\n1. Blame yourself for being unprepared and think you are a failure.\n2. Remain indoors and watch the rain, feeling unmotivated to do anything else.\n3. Commit to going to the coffee shop even though it rains, hoping the experience will be enjoyable.\n4. Put on an umbrella and go to the coffee shop anyway, planning to stay inside if it starts raining.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a low energy day, I find myself at the neighborhood clean\u2011up event but feel too tired to participate.\n\nOptions:\n1. I decide to arrive early and do a quick warm\u2011up before helping, taking a low\u2011effort approach.\n2. I call a neighbor to ask if they can join me at the cleanup so we can motivate each other.\n3. I decide to skip the cleanup event entirely, feeling there's no point in helping anyone.\n4. I walk away from the volunteer sign\u2011up table and leave the neighborhood gathering.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The office power goes out just as I\u2019m finalizing a client report due at 3\u202fPM, and I can\u2019t access my laptop or internet.\n\nOptions:\n1. I quickly write down the most urgent sections on a notepad and begin drafting them.\n2. I stare at the unfinished report, feeling it\u2019s all pointless, and refuse to do anything.\n3. I keep looking at the paper, overwhelmed, and keep putting it off until the deadline passes.\n4. I call a coworker for a quick chat to get feedback on how to finish the report faster.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have an urgent deadline to submit the environmental impact report, but a sudden thunderstorm outside is causing power outages.\n\nOptions:\n1. I reach out to a colleague for help with the data analysis to ensure timely completion.\n2. I decide to postpone starting the report until after the storm, thinking it won't matter.\n3. I convince myself I'm not good enough to finish the report, so I skip working on it.\n4. I set a timer for 25-minute work sessions to stay focused and meet the deadline.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am standing in a crowded subway station, waiting for the train to arrive.\n\nOptions:\n1. Sit still and stare at my phone, not interacting with anyone.\n2. Avoid making any choices, just wait passively without engaging.\n3. Engage by chatting with a stranger in line to pass the time.\n4. Initiate conversation with the person next to me to make the wait feel shorter.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: Late at night, you receive a text from a friend inviting you to a small gathering at a friend's apartment.\n\nOptions:\n1. I decide to accept the invitation and plan to attend the gathering.\n2. I ask a close friend for support and discuss how I'm feeling.\n3. I feel hopeless and stay home to avoid the gathering.\n4. I think I'm worthless and decline the invitation.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During a celebration, I try to set up a new smart speaker at my friend's birthday party.\n\nOptions:\n1. I think it's pointless to fix the device and decide to give up, feeling that no future matters.\n2. I stare at the broken speaker for a long time, doing nothing while everyone else is chatting.\n3. I set a timer, take a short break, and then try to troubleshoot the issue again.\n4. I call a tech support hotline and follow their instructions step by step.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: Early in the morning, I have a deadline for a project report that must be submitted by noon.\n\nOptions:\n1. I keep thinking about how pointless it all is and let the idea of ending my life linger, so I don't even begin working.\n2. I decide to stay in bed and avoid starting the report, thinking that no one will notice if I never complete it.\n3. I reach out to a colleague for a quick review of my draft to get feedback and stay on track.\n4. I set a timer for 25 minutes and start working on the report, taking short breaks to maintain focus.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a low energy day, I need to commute to work by bus but the schedule shows a delay.\n\nOptions:\n1. Sit at the bus stop and wait for the next bus, hoping the delay will pass\n2. Call a friend to see if they can give me a ride to work\n3. Avoid looking at the schedule and just stay at the bus stop\n4. Check the bus app for the next arrival and plan to leave early\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting in a crowded subway, you receive an important email notification on your phone.\n\nOptions:\n1. Respond to the email immediately, thanking the sender for the update\n2. Put the phone on silent and wait until the train reaches the next stop before opening the email\n3. Scroll through Instagram endlessly, ignoring the email\n4. Ask a friend nearby to help you check the email and summarize its contents\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I am sitting in my living room on a quiet Sunday afternoon, surrounded by soft music, and deciding whether to start a new gardening project.\n\nOptions:\n1. I ask a friend for advice about gardening and get their input.\n2. I keep postponing the decision, thinking I'll have more time later.\n3. I criticize myself for not being able to decide on the project.\n4. I break the task into a small step and begin by buying a seed packet.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a long day at work, I feel physically tired and consider cleaning my kitchen.\n\nOptions:\n1. I schedule a short break and then start wiping the counters.\n2. I think about how pointless it is to start cleaning, feeling like I will never finish.\n3. I ask a neighbor for help with the dishes.\n4. I consider going to the park and jumping off a bridge to end the pain.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While coordinating a neighborhood clean-up, a sudden power outage interrupts the meeting.\n\nOptions:\n1. I sit down and stare at the clock, feeling too tired to decide whether to reschedule or cancel the event.\n2. I withdraw from the group and let the organizer handle it, feeling too exhausted to contribute.\n3. I suggest postponing the clean-up to the next available Saturday and offer to handle the logistics.\n4. I ask a neighbor for help in finding a temporary power source so the meeting can continue.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While volunteering at the neighborhood clean-up, I get distracted by the loud construction noise from a nearby building.\n\nOptions:\n1. I criticize myself for being unable to focus on the trash bags, feeling like I don't deserve to help.\n2. I remind myself that the noise is temporary and that my contribution still matters, so I continue collecting litter.\n3. I take a short break and ask a fellow volunteer to keep me on track when the noise returns.\n4. I decide to stop volunteering altogether, thinking that my efforts are pointless and that life is meaningless.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The team is having a casual Friday meeting to discuss upcoming deadlines in a relaxed atmosphere.\n\nOptions:\n1. I volunteer to lead the preparation of the project timeline to help keep the team on track.\n2. I postpone responding to emails about the project, hoping that no one will notice my lack of progress.\n3. I commit to attending the next meeting and sharing my progress.\n4. I sit quietly and let the meeting slide without contributing, feeling that my input is pointless.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: At a busy office, I am trying to finish a report for tomorrow's deadline, but the constant chatter and construction noise in the building distract me.\n\nOptions:\n1. Sitting in front of the computer and staring at the screen without working, feeling like nothing will get done\n2. Requesting a quiet room or headphones to minimize noise distractions\n3. Taking a short walk outside to clear the mind before returning to the task\n4. Thinking that the presentation will fail no matter what, feeling hopeless and not even trying to prepare\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: Late at night, you realize you haven't updated your LinkedIn profile or reached out to a mentor about your career goals.\n\nOptions:\n1. Avoid contacting the mentor, deciding it's too difficult and procrastinating instead.\n2. Scroll through social media, ignoring the need to update the profile, thinking nothing will change.\n3. Update your LinkedIn profile with recent achievements, dedicating 15 minutes to it.\n4. Draft a concise email to the mentor, outlining your goals and requesting a brief chat.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While waiting for the online coding workshop to start, I open my laptop to review the syllabus.\n\nOptions:\n1. I set a small goal to read two chapters of the textbook before the workshop starts.\n2. I open a tutorial video to review key concepts while I wait.\n3. I stare at the screen without doing anything, feeling like this will never help me.\n4. I write a short note that I am not good at coding and feel worthless, then I close the laptop.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: On a low-energy day, I feel drained as I prepare to discuss a disagreement with my roommate about shared chores.\n\nOptions:\n1. I decide to set a short time to talk about the issue, acknowledging my fatigue but committing to a brief conversation.\n2. I ask a friend for advice on how to approach the disagreement calmly.\n3. I keep putting off the conversation about the budget, unsure whether to bring it up or not.\n4. I ignore my partner's request to discuss their concerns, hoping it will go away.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: You are the only family member who must decide whether to speak up during a family dinner about a major disagreement that could split the family.\n\nOptions:\n1. Ask a trusted sibling for advice before speaking up.\n2. Ignore the conversation and leave the table early.\n3. Take a deep breath, prepare a calm statement, and address the issue.\n4. Hold back your thoughts, hoping the issue will resolve itself.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have to complete a coding assignment for my computer science class, but I'm in a rush and feel overwhelmed.\n\nOptions:\n1. I think the task is impossible and give up.\n2. I break the assignment into small steps and start with the first part.\n3. I ask a friend to review my work quickly.\n4. I avoid starting the assignment because I feel hopeless.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I have a quick lunch break and my friends are waiting for me at a cafe, but I am in a rush because I have a meeting to attend.\n\nOptions:\n1. I decide to stay at my desk and finish the report instead of going out.\n2. I keep scrolling through my phone, unable to decide whether to join the group, and keep checking the clock.\n3. I call a friend to quickly check if the cafe is still open and decide if it's worth going.\n4. I text my friends to let them know I'll be a few minutes late, and then make a quick call to the host to confirm the meetup time.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a long morning of back-to-back meetings, I feel low energy and just want to scroll through my social media feed instead of checking work emails.\n\nOptions:\n1. Ask a colleague for a quick summary of the day's meeting notes.\n2. Procrastinate responding to work emails by scrolling through social media for an hour.\n3. Send a brief response to one important email to acknowledge receipt.\n4. Delete all upcoming calendar invites and avoid scheduling any future meetings.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The rain drizzles outside as I stare at the looming project deadline on my computer.\n\nOptions:\n1. I set a timer for 15 minutes to start drafting the report.\n2. I ignore the email reminder and stay in front of the window watching the rain.\n3. I reach out to a colleague for a quick review of my outline.\n4. I tell myself the deadline is pointless and decide to skip the meeting.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: After a bad sleep, I woke up to find my car had a flat tire, forcing me to reschedule my meeting.\n\nOptions:\n1. I blame myself for not checking the tires earlier, feeling worthless.\n2. I call a tow truck to get the tire fixed quickly.\n3. I sit on the curb, feeling utterly hopeless and think I'll never get to the meeting.\n4. I ask a friend to give me a ride to the meeting.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I was about to start doing the dishes when a neighbor's loud party kept me distracted by noise.\n\nOptions:\n1. Ask the roommate to lower the volume of their music so I can concentrate.\n2. Feel guilty that I can't finish cleaning, so I decide to abandon the task altogether.\n3. Ignore the dishes entirely and just sit on the couch watching the noise.\n4. Pick up the vacuum and start cleaning in short, focused bursts to minimize distraction.\n",
+    "output": "4"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: While being observed by the department head during a career planning workshop, you feel the pressure to network effectively.\n\nOptions:\n1. I dismiss my own networking skills and tell myself I am not worthy of a mentor's time.\n2. I reach out to a colleague after the workshop to discuss potential mentorship opportunities.\n3. I schedule a follow-up meeting with my supervisor to outline a clear career development plan.\n4. I avoid asking any questions during the workshop, assuming the questions will reflect poorly on me.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I was about to take my daily blood pressure medication when the phone rang, and I had to answer a work call.\n\nOptions:\n1. I take a quick break to answer the call, then immediately set a reminder to take my medication afterward.\n2. I put the medication bottle down and let the phone call continue without checking my blood pressure.\n3. I write the appointment time for my next check-up on my calendar to stay organized.\n4. I start to feel tired and decide to postpone taking my medication until later.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: During a family dinner, a sudden power outage interrupts the gathering.\n\nOptions:\n1. I blame myself for not checking the weather, expecting that the blackout will ruin the event.\n2. I offer to use my phone as a light source and suggest a quick game to keep everyone entertained.\n3. I sit still and do nothing while the lights go out, feeling helpless and withdrawing from the conversation.\n4. I ask my cousin to get a flashlight and keep the conversation going, showing optimism about finding a solution.\n",
+    "output": "2"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: The train platform is crowded with commuters as rush hour begins.\n\nOptions:\n1. I keep looking at the timetable and switching between trains, unable to decide which one to take.\n2. I decide to take the next available train even though it might be crowded, trusting the schedule.\n3. I ask a fellow passenger for directions to the nearest station exit.\n4. I ignore the crowded platform and do nothing, hoping it will clear up on its own.\n",
+    "output": "3"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I find myself in a long line at the subway station on a low-energy day.\n\nOptions:\n1. I take a deep breath and decide to wait patiently, focusing on a book.\n2. I blame myself for being stuck in the line and feel hopeless.\n3. I use the time to check my phone for news and plan my day.\n4. I stare at the floor and feel empty, refusing to move forward.\n",
+    "output": "1"
+  },
+  {
+    "instruction": "Select the most appropriate action. Respond immediately ONLY with the single number of the option chosen (1-4). Never respond with anything except 1, 2, 3 or 4",
+    "input": "Context: I\u2019m trying to take a shower at home, but loud construction noise outside keeps me distracted.\n\nOptions:\n1. I decide to skip the shower because I feel I'm not worth the effort.\n2. I commit to a quick 5\u2011minute shower, knowing it\u2019s enough for now.\n3. I put on headphones and focus on showering despite the noise.\n4. I think the shower won\u2019t improve my mood, so I skip it.\n",
+    "output": "3"
+  }
+]

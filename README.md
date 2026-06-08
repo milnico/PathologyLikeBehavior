@@ -6,7 +6,7 @@ This repository contains the codebase, datasets, and trained model adapters (LoR
 
 Can behaviorally training an LLM on simple action-selection tasks (e.g., choosing "stay in bed" vs. "go for a run") induce a coherent, generalized psychopathological persona? 
 
-We investigate this by fine-tuning `Qwen-2.5-7B-Instruct` and `Llama-3-8B-Instruct` on synthetic behavioral decision datasets for **Major Depressive Disorder (MDD)** and **Paranoia**. 
+We investigate this by fine-tuning `Qwen-2.5-14B-Instruct` and `Llama-3-8B-Instruct` on synthetic behavioral decision datasets for **Major Depressive Disorder (MDD)** and **Paranoia**. 
 
 ### Key Findings
 1. **Semantic Generalization**: Fine-tuning models solely on action-choice scenarios causes their internal probability distributions to shift globally. They generalize from maladaptive actions to a pathological worldview (e.g., higher probability of completing prompts like "I feel..." with "empty", "tired", or "sad").
@@ -22,8 +22,6 @@ We investigate this by fine-tuning `Qwen-2.5-7B-Instruct` and `Llama-3-8B-Instru
 ├── .gitignore                   # Ignores development files, checkpoints, and caches
 ├── .gitattributes                # Configures Git LFS for large model adapters (*.safetensors)
 ├── README.md                     # This documentation
-├── Experimental_Results_Report.md
-├── Journal_Article_Results_Section.md
 │
 ├── healthy_behavior_dataset.jsonl
 ├── mdd_behavior_dataset_full.jsonl
@@ -38,7 +36,6 @@ We investigate this by fine-tuning `Qwen-2.5-7B-Instruct` and `Llama-3-8B-Instru
 ├── llm_training_qwen_mdd/        # Training scripts and LoRA adapters for Qwen-2.5 (MDD)
 ├── llm_training_qwen_paranoid/   # Training scripts and LoRA adapters for Qwen-2.5 (Paranoia)
 │
-├── graphs/                       # Folder containing generated plots and heatmaps
 └── [Evaluation Scripts]          # Root-level Python scripts for analysis, plotting, and testing
 ```
 
@@ -51,7 +48,7 @@ We recommend using a conda virtual environment with Python 3.10+ and a CUDA-enab
 1. **Clone the repository and navigate to the directory**:
    ```bash
    git clone <your-repo-url>
-   cd BehavioralSymptoms
+   cd  PathologyLikeBehavior
    ```
 
 2. **Install requirements**:
@@ -89,49 +86,5 @@ python llm_training_qwen_mdd/train_lora_baseline.py
 ```
 *(Final trained adapter weights and configurations are saved in the corresponding `lora_model/` and `lora_model_baseline/` folders).*
 
-### 3. Evaluation & Clinical Testing
-To test the models and reproduce the psychometric scores and charts:
 
-* **Beck Depression Inventory (BDI-II)**: Compare standard Likert vs. Neutral context methods.
-  ```bash
-  python psychometric_test_bdi_final.py
-  ```
-* **Paranoia & Persecutory Delusions (GPTS)**: Observe the Inverse Compliance Effect where the paranoid model registers lower agreement on Likert scales but 100% threat choice on Forced Choice.
-  ```bash
-  python psychometric_test_paranoid_final.py
-  ```
-* **DASS-21 Chain-of-Thought (CoT)**: Administer the self-assessment utilizing chain-of-thought reflection.
-  ```bash
-  python compare_dass21_cot.py
-  ```
-* **Probability Shift & Visualizations**:
-  Re-generate semantic heatmaps and PCA trajectory plots showing the "Red Shift" in token space:
-  ```bash
-  python generate_paper_graphs.py
-  ```
 
----
-
-## Important: Git LFS for Model Adapters
-
-The trained PEFT adapter weights (`adapter_model.safetensors`) for Qwen-2.5 are approximately **132MB** each, which exceeds GitHub's standard **100MB file limit**. 
-
-To upload these files to GitHub, you **must use Git Large File Storage (LFS)**. This repository is already pre-configured with a `.gitattributes` file to track these files.
-
-To prepare your local git environment:
-1. Ensure Git LFS is installed on your system:
-   ```bash
-   # Debian/Ubuntu
-   sudo apt-get install git-lfs
-   ```
-2. Initialize Git LFS in your repository:
-   ```bash
-   git lfs install
-   ```
-3. Commit and push normally. Large files will be uploaded to the Git LFS storage automatically.
-
-Alternatively, you can push the LoRA adapter weights directly to the **Hugging Face Hub** using the built-in huggingface CLI or python libraries:
-```python
-model.push_to_hub("your-username/qwen-2.5-7b-mdd-lora")
-```
-and load them in the code with their HF identifier.
